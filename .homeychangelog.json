@@ -139,5 +139,8 @@
   },
   "1.6.1": {
     "en": "Bug fixed, QoL Improvements, New Settings UI"
+  },
+  "1.6.2": {
+    "en": "Fix Swedish less-than-or-equal flow labels"
   }
 }
