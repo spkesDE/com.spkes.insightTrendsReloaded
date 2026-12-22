@@ -145,5 +145,8 @@
   },
   "1.6.3": {
     "en": "Added German and Swedish readme, fixed spelling errors in German and Swedish texts"
+  },
+  "1.6.4": {
+    "en": "Added Dutch and Norwegian translations"
   }
 }
