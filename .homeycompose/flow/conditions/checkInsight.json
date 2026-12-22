@@ -2,12 +2,16 @@
   "title": {
     "en": "Check Insight",
     "de": "Überprüfe Einblick",
-    "sv": "Testa Insights-data"
+    "sv": "Testa Insights-data",
+    "nl": "Controleer Insight",
+    "no": "Sjekk Insight"
   },
   "titleFormatted": {
     "en": "Check if [[characteristic]] is [[operator]] [[value]] for the past [[range]] [[unit]] on [[insight]], ignoring values below [[ignoreBelow]] and above [[ignoreAbove]]",
     "de": "Prüfe ob [[characteristic]] [[operator]] [[value]], für die vergangenen [[range]] [[unit]] auf [[insight]], ohne Werte unter [[ignoreBelow]] und über [[ignoreAbove]], ist.",
-    "sv": "Testa om [[characteristic]] för [[insight]] är [[operator]] [[value]] under de senaste [[range]] [[unit]], utan värden under [[ignoreBelow]] och över [[ignoreAbove]]."
+    "sv": "Testa om [[characteristic]] för [[insight]] är [[operator]] [[value]] under de senaste [[range]] [[unit]], utan värden under [[ignoreBelow]] och över [[ignoreAbove]].",
+    "nl": "Controleer of [[characteristic]] van [[insight]] [[operator]] [[value]] is in de afgelopen [[range]] [[unit]], zonder waarden onder [[ignoreBelow]] en boven [[ignoreAbove]]",
+    "no": "Sjekk om [[characteristic]] for [[insight]] er [[operator]] [[value]] de siste [[range]] [[unit]], uten verdier under [[ignoreBelow]] og over [[ignoreAbove]]"
   },
   "args": [
     {
@@ -16,7 +20,9 @@
       "title": {
         "en": "Insight",
         "de": "Einblick",
-        "sv": "Insights-data"
+        "sv": "Insights-data",
+        "nl": "Insight",
+        "no": "Insight"
       }
     },
     {
@@ -25,7 +31,9 @@
       "title": {
         "en": "Time range",
         "de": "Zeitraum",
-        "sv": "Tidsintervall"
+        "sv": "Tidsintervall",
+        "nl": "Tijdsbereik",
+        "no": "Tidsrom"
       },
       "min": 1,
       "value": 15
@@ -36,7 +44,9 @@
       "title": {
         "en": "Time unit",
         "de": "Zeiteinheit",
-        "sv": "Tidsenhet"
+        "sv": "Tidsenhet",
+        "nl": "Tijdseenheid",
+        "no": "Tidsenhet"
       },
       "values": [
         {
@@ -44,7 +54,9 @@
           "label": {
             "en": "Minutes",
             "de": "Minuten",
-            "sv": "Minuter"
+            "sv": "Minuter",
+            "nl": "Minuten",
+            "no": "Minutter"
           }
         },
         {
@@ -52,7 +64,9 @@
           "label": {
             "en": "Hours",
             "de": "Stunden",
-            "sv": "Timmar"
+            "sv": "Timmar",
+            "nl": "Uren",
+            "no": "Timer"
           }
         },
         {
@@ -60,7 +74,9 @@
           "label": {
             "en": "Days",
             "de": "Tage",
-            "sv": "Dagar"
+            "sv": "Dagar",
+            "nl": "Dagen",
+            "no": "Dager"
           }
         }
       ]
@@ -71,7 +87,9 @@
       "title": {
         "en": "Characteristic",
         "de": "Eigenschaft",
-        "sv": "Statistikfunktion"
+        "sv": "Statistikfunktion",
+        "nl": "Kenmerk",
+        "no": "Egenskap"
       },
       "values": [
         {
@@ -79,7 +97,9 @@
           "label": {
             "en": "Minimum",
             "de": "der Minimalwert",
-            "sv": "Minimivärdet"
+            "sv": "Minimivärdet",
+            "nl": "het minimum",
+            "no": "minimumsverdien"
           }
         },
         {
@@ -87,7 +107,9 @@
           "label": {
             "en": "Maximum",
             "de": "der Maximalwert",
-            "sv": "Maximivärdet"
+            "sv": "Maximivärdet",
+            "nl": "het maximum",
+            "no": "maksimumsverdien"
           }
         },
         {
@@ -95,7 +117,9 @@
           "label": {
             "en": "Average",
             "de": "der Mittelwert",
-            "sv": "Medelvärdet"
+            "sv": "Medelvärdet",
+            "nl": "het gemiddelde",
+            "no": "gjennomsnittet"
           }
         },
         {
@@ -103,7 +127,9 @@
           "label": {
             "en": "Median",
             "de": "der Medianwert",
-            "sv": "Medianvärdet"
+            "sv": "Medianvärdet",
+            "nl": "de mediaan",
+            "no": "medianen"
           }
         },
         {
@@ -111,7 +137,9 @@
           "label": {
             "en": "Trend",
             "de": "die Tendenz",
-            "sv": "Trendvärdet"
+            "sv": "Trendvärdet",
+            "nl": "de trend",
+            "no": "trenden"
           }
         },
         {
@@ -119,7 +147,9 @@
           "label": {
             "en": "Standard Deviation",
             "de": "die Standardabweichung",
-            "sv": "Standardavvikelsen"
+            "sv": "Standardavvikelsen",
+            "nl": "de standaardafwijking",
+            "no": "standardavviket"
           }
         }
       ]
@@ -130,7 +160,9 @@
       "title": {
         "en": "Operator",
         "de": "Operator",
-        "sv": "Relation"
+        "sv": "Relation",
+        "nl": "Operator",
+        "no": "Operator"
       },
       "values": [
         {
@@ -138,7 +170,9 @@
           "label": {
             "en": "smaller than",
             "de": "kleiner als",
-            "sv": "mindre än"
+            "sv": "mindre än",
+            "nl": "kleiner dan",
+            "no": "mindre enn"
           }
         },
         {
@@ -146,7 +180,9 @@
           "label": {
             "en": "smaller than or equals to",
             "de": "kleiner oder gleich als",
-            "sv": "mindre än eller lika med"
+            "sv": "mindre än eller lika med",
+            "nl": "kleiner dan of gelijk aan",
+            "no": "mindre enn eller lik"
           }
         },
         {
@@ -154,7 +190,9 @@
           "label": {
             "en": "equal to",
             "de": "gleich als",
-            "sv": "lika med"
+            "sv": "lika med",
+            "nl": "gelijk aan",
+            "no": "lik"
           }
         },
         {
@@ -162,7 +200,9 @@
           "label": {
             "en": "not equal to",
             "de": "nicht gleich als",
-            "sv": "inte lika med"
+            "sv": "inte lika med",
+            "nl": "niet gelijk aan",
+            "no": "ikke lik"
           }
         },
         {
@@ -170,7 +210,9 @@
           "label": {
             "en": "greater or equal than",
             "de": "größer oder gleich als",
-            "sv": "större än eller lika med"
+            "sv": "större än eller lika med",
+            "nl": "groter dan of gelijk aan",
+            "no": "større enn eller lik"
           }
         },
         {
@@ -178,7 +220,9 @@
           "label": {
             "en": "greater than",
             "de": "größer als",
-            "sv": "större än"
+            "sv": "större än",
+            "nl": "groter dan",
+            "no": "større enn"
           }
         }
       ]
@@ -189,7 +233,9 @@
       "title": {
         "en": "Value",
         "de": "Wert",
-        "sv": "Värde"
+        "sv": "Värde",
+        "nl": "Waarde",
+        "no": "Verdi"
       }
     },
     {
@@ -198,12 +244,16 @@
       "title": {
         "en": "Ignore values below",
         "de": "Werte ignorieren unter",
-        "sv": "Ignorera värden under"
+        "sv": "Ignorera värden under",
+        "nl": "Negeer waarden onder",
+        "no": "Ignorer verdier under"
       },
       "placeholder": {
         "en": "Optional",
         "de": "Optional",
-        "sv": "Valfri"
+        "sv": "Valfri",
+        "nl": "Optioneel",
+        "no": "Valgfritt"
       },
       "required": false
     },
@@ -213,12 +263,16 @@
       "title": {
         "en": "Ignore values above",
         "de": "Werte ignorieren über",
-        "sv": "Ignorera värden över"
+        "sv": "Ignorera värden över",
+        "nl": "Negeer waarden boven",
+        "no": "Ignorer verdier over"
       },
       "placeholder": {
         "en": "Optional",
         "de": "Optional",
-        "sv": "Valfri"
+        "sv": "Valfri",
+        "nl": "Optioneel",
+        "no": "Valgfritt"
       },
       "required": false
     }

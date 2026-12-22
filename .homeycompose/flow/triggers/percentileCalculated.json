@@ -2,17 +2,23 @@
   "title": {
     "en": "Percentile calculated",
     "de": "Perzentil berechnet",
-    "sv": "Percentilen beräknad"
+    "sv": "Percentilen beräknad",
+    "nl": "Percentiel berekend",
+    "no": "Persentil beregnet"
   },
   "hint": {
     "en": "Use the 'Calculate percentile' THEN Card to trigger this card.",
     "de": "Verwenden Sie die DANN-Karte „Calculate percentile“, um diese Karte auszulösen.",
-    "sv": "Använd DÅ-kortet 'Beräkna percentilen' i ett annat flöde för att trigga detta kort."
+    "sv": "Använd DÅ-kortet 'Beräkna percentilen' i ett annat flöde för att trigga detta kort.",
+    "nl": "Gebruik de DAN-kaart 'Bereken percentiel' om deze kaart te activeren.",
+    "no": "Bruk SÅ-kortet 'Beregn persentil' for å utløse dette kortet."
   },
   "titleFormatted": {
     "en": "When the percentile calculation for [[insight]] has finished",
     "de": "Wenn die Perzentilberechnung für [[insight]] abgeschlossen ist",
-    "sv": "När percentilen för [[insight]] är beräknad"
+    "sv": "När percentilen för [[insight]] är beräknad",
+    "nl": "Als de percentielberekening voor [[insight]] klaar is",
+    "no": "Når persentilberegningen for [[insight]] er ferdig"
   },
   "args": [
     {
@@ -21,7 +27,9 @@
       "title": {
         "en": "Insight",
         "de": "Einblick",
-        "sv": "Insights-data"
+        "sv": "Insights-data",
+        "nl": "Insight",
+        "no": "Insight"
       }
     }
   ],
@@ -32,7 +40,9 @@
       "title": {
         "en": "Value",
         "de": "Wert",
-        "sv": "Värde"
+        "sv": "Värde",
+        "nl": "Waarde",
+        "no": "Verdi"
       },
       "example": 25.3
     },
@@ -42,7 +52,9 @@
       "title": {
         "en": "Percent",
         "de": "Prozent",
-        "sv": "Procent"
+        "sv": "Procent",
+        "nl": "Procent",
+        "no": "Prosent"
       },
       "example": 50
     },
@@ -52,7 +64,9 @@
       "title": {
         "en": "Number of used data points",
         "de": "Anzahl der verwendeten Daten",
-        "sv": "Antal använda datapunkter"
+        "sv": "Antal använda datapunkter",
+        "nl": "Aantal gebruikte datapunten",
+        "no": "Antall brukte datapunkter"
       },
       "example": 1337
     },
@@ -62,7 +76,9 @@
       "title": {
         "en": "Time range",
         "de": "Zeitraum",
-        "sv": "Tidsintervall"
+        "sv": "Tidsintervall",
+        "nl": "Tijdsbereik",
+        "no": "Tidsrom"
       },
       "example": 15
     },
@@ -72,7 +88,9 @@
       "title": {
         "en": "Time unit (minutes, hours, days)",
         "de": "Zeiteinheit (minutes, hours, days)",
-        "sv": "Tidsenhet (minutes, hours, days)"
+        "sv": "Tidsenhet (minutes, hours, days)",
+        "nl": "Tijdseenheid (minutes, hours, days)",
+        "no": "Tidsenhet (minutes, hours, days)"
       },
       "example": "minutes"
     },
@@ -82,7 +100,9 @@
       "title": {
         "en": "Label",
         "de": "Label",
-        "sv": "Etikett"
+        "sv": "Etikett",
+        "nl": "Label",
+        "no": "Etikett"
       },
       "example": "daily"
     }

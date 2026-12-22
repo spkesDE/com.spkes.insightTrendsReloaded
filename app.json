@@ -1,7 +1,7 @@
 {
   "_comment": "This file is generated. Please edit .homeycompose/app.json instead.",
   "id": "com.spkes.insightTrendsReloaded",
-  "version": "1.6.2",
+  "version": "1.6.3",
   "compatibility": ">=8.1.0",
   "sdk": 3,
   "brandColor": "#AA3939",
@@ -11,12 +11,16 @@
   "name": {
     "en": "Insight Trends Reloaded",
     "de": "Insight Trends Reloaded",
-    "sv": "Insight Trends Reloaded"
+    "sv": "Insight Trends Reloaded",
+    "nl": "Insight Trends Reloaded",
+    "no": "Insight Trends Reloaded"
   },
   "description": {
     "en": "Get more out of your Insights",
     "de": "Hole mehr aus deinen Insights heraus!",
-    "sv": "Mer nytta av dina Insights-data!"
+    "sv": "Mer nytta av dina Insights-data!",
+    "nl": "Haal meer uit je Insights",
+    "no": "Få mer ut av Insights"
   },
   "category": [
     "tools"
@@ -76,17 +80,23 @@
         "title": {
           "en": "Percentile calculated",
           "de": "Perzentil berechnet",
-          "sv": "Percentilen beräknad"
+          "sv": "Percentilen beräknad",
+          "nl": "Percentiel berekend",
+          "no": "Persentil beregnet"
         },
         "hint": {
           "en": "Use the 'Calculate percentile' THEN Card to trigger this card.",
           "de": "Verwenden Sie die DANN-Karte „Calculate percentile“, um diese Karte auszulösen.",
-          "sv": "Använd DÅ-kortet 'Beräkna percentilen' i ett annat flöde för att trigga detta kort."
+          "sv": "Använd DÅ-kortet 'Beräkna percentilen' i ett annat flöde för att trigga detta kort.",
+          "nl": "Gebruik de DAN-kaart 'Bereken percentiel' om deze kaart te activeren.",
+          "no": "Bruk SÅ-kortet 'Beregn persentil' for å utløse dette kortet."
         },
         "titleFormatted": {
           "en": "When the percentile calculation for [[insight]] has finished",
           "de": "Wenn die Perzentilberechnung für [[insight]] abgeschlossen ist",
-          "sv": "När percentilen för [[insight]] är beräknad"
+          "sv": "När percentilen för [[insight]] är beräknad",
+          "nl": "Als de percentielberekening voor [[insight]] klaar is",
+          "no": "Når persentilberegningen for [[insight]] er ferdig"
         },
         "args": [
           {
@@ -95,7 +105,9 @@
             "title": {
               "en": "Insight",
               "de": "Einblick",
-              "sv": "Insights-data"
+              "sv": "Insights-data",
+              "nl": "Insight",
+              "no": "Insight"
             }
           }
         ],
@@ -106,7 +118,9 @@
             "title": {
               "en": "Value",
               "de": "Wert",
-              "sv": "Värde"
+              "sv": "Värde",
+              "nl": "Waarde",
+              "no": "Verdi"
             },
             "example": 25.3
           },
@@ -116,7 +130,9 @@
             "title": {
               "en": "Percent",
               "de": "Prozent",
-              "sv": "Procent"
+              "sv": "Procent",
+              "nl": "Procent",
+              "no": "Prosent"
             },
             "example": 50
           },
@@ -126,7 +142,9 @@
             "title": {
               "en": "Number of used data points",
               "de": "Anzahl der verwendeten Daten",
-              "sv": "Antal använda datapunkter"
+              "sv": "Antal använda datapunkter",
+              "nl": "Aantal gebruikte datapunten",
+              "no": "Antall brukte datapunkter"
             },
             "example": 1337
           },
@@ -136,7 +154,9 @@
             "title": {
               "en": "Time range",
               "de": "Zeitraum",
-              "sv": "Tidsintervall"
+              "sv": "Tidsintervall",
+              "nl": "Tijdsbereik",
+              "no": "Tidsrom"
             },
             "example": 15
           },
@@ -146,7 +166,9 @@
             "title": {
               "en": "Time unit (minutes, hours, days)",
               "de": "Zeiteinheit (minutes, hours, days)",
-              "sv": "Tidsenhet (minutes, hours, days)"
+              "sv": "Tidsenhet (minutes, hours, days)",
+              "nl": "Tijdseenheid (minutes, hours, days)",
+              "no": "Tidsenhet (minutes, hours, days)"
             },
             "example": "minutes"
           },
@@ -156,7 +178,9 @@
             "title": {
               "en": "Label",
               "de": "Label",
-              "sv": "Etikett"
+              "sv": "Etikett",
+              "nl": "Label",
+              "no": "Etikett"
             },
             "example": "daily"
           }
@@ -167,17 +191,23 @@
         "title": {
           "en": "Trend calculated",
           "de": "Tendenz berechnet",
-          "sv": "Trenden beräknad"
+          "sv": "Trenden beräknad",
+          "nl": "Trend berekend",
+          "no": "Trend beregnet"
         },
         "hint": {
           "en": "Use the 'Calculate trend' THEN Card to trigger this card.",
           "de": "Verwenden Sie die DANN-Karte „Trend berechnen“, um diese Karte auszulösen.",
-          "sv": "Använd DÅ-kortet 'Beräkna trenden' i ett annat flöde för att trigga detta kort"
+          "sv": "Använd DÅ-kortet 'Beräkna trenden' i ett annat flöde för att trigga detta kort",
+          "nl": "Gebruik de DAN-kaart 'Bereken trend' om deze kaart te activeren.",
+          "no": "Bruk SÅ-kortet 'Beregn trend' for å utløse dette kortet."
         },
         "titleFormatted": {
           "en": "When the trend calculation for [[insight]] has finished",
           "de": "Wenn die Trendberechnung für [[insight]] abgeschlossen ist",
-          "sv": "När trenden för [[insight]] är beräknad"
+          "sv": "När trenden för [[insight]] är beräknad",
+          "nl": "Als de trendberekening voor [[insight]] klaar is",
+          "no": "Når trendberegningen for [[insight]] er ferdig"
         },
         "args": [
           {
@@ -186,7 +216,9 @@
             "title": {
               "en": "Insight",
               "de": "Einblick",
-              "sv": "Insights-data"
+              "sv": "Insights-data",
+              "nl": "Insight",
+              "no": "Insight"
             }
           }
         ],
@@ -197,7 +229,9 @@
             "title": {
               "en": "Minimum Value",
               "de": "Minimalwert",
-              "sv": "Minimivärde"
+              "sv": "Minimivärde",
+              "nl": "Minimumwaarde",
+              "no": "Minimumsverdi"
             },
             "example": -1337
           },
@@ -207,7 +241,9 @@
             "title": {
               "en": "Maximum Value",
               "de": "Maximalwert",
-              "sv": "Maximivärde"
+              "sv": "Maximivärde",
+              "nl": "Maximumwaarde",
+              "no": "Maksimumsverdi"
             },
             "example": 1337
           },
@@ -217,7 +253,9 @@
             "title": {
               "en": "Average Value",
               "de": "Mittelwert",
-              "sv": "Medelvärde"
+              "sv": "Medelvärde",
+              "nl": "Gemiddelde waarde",
+              "no": "Gjennomsnittsverdi"
             },
             "example": 668.5
           },
@@ -227,7 +265,9 @@
             "title": {
               "en": "Median",
               "de": "Median",
-              "sv": "Medianvärde"
+              "sv": "Medianvärde",
+              "nl": "Mediaan",
+              "no": "Median"
             },
             "example": 668.5
           },
@@ -237,7 +277,9 @@
             "title": {
               "en": "Standard Deviation",
               "de": "Standardabweichung",
-              "sv": "Standardavvikelse"
+              "sv": "Standardavvikelse",
+              "nl": "Standaardafwijking",
+              "no": "Standardavvik"
             },
             "example": 13.37
           },
@@ -247,7 +289,9 @@
             "title": {
               "en": "Trend",
               "de": "Tendenz",
-              "sv": "Trend"
+              "sv": "Trend",
+              "nl": "Trend",
+              "no": "Trend"
             },
             "example": 1.337
           },
@@ -257,7 +301,9 @@
             "title": {
               "en": "Trend direction",
               "de": "Tendenzrichtung",
-              "sv": "Trendriktning"
+              "sv": "Trendriktning",
+              "nl": "Trendrichting",
+              "no": "Trendretning"
             },
             "example": "up"
           },
@@ -267,7 +313,9 @@
             "title": {
               "en": "First value",
               "de": "Erster Wert",
-              "sv": "Första värdet"
+              "sv": "Första värdet",
+              "nl": "Eerste waarde",
+              "no": "Første verdi"
             },
             "example": 1
           },
@@ -277,7 +325,9 @@
             "title": {
               "en": "First value timestamp",
               "de": "Erster Wert Zeitstempel",
-              "sv": "Första värdet tidsstämpel"
+              "sv": "Första värdet tidsstämpel",
+              "nl": "Tijdstempel eerste waarde",
+              "no": "Tidsstempel for første verdi"
             },
             "example": 1667631600
           },
@@ -287,7 +337,9 @@
             "title": {
               "en": "First value formatted date",
               "de": "Erster Wert formatiertes Datum",
-              "sv": "Första värdet formaterat datum"
+              "sv": "Första värdet formaterat datum",
+              "nl": "Opgemaakte datum eerste waarde",
+              "no": "Formatert dato for første verdi"
             },
             "example": "06/11/2022, 09:00:00"
           },
@@ -297,7 +349,9 @@
             "title": {
               "en": "Last value",
               "de": "Letzter Wert",
-              "sv": "Sista värde"
+              "sv": "Sista värde",
+              "nl": "Laatste waarde",
+              "no": "Siste verdi"
             },
             "example": 1.337
           },
@@ -307,7 +361,9 @@
             "title": {
               "en": "Last value timestamp",
               "de": "Letzter Wert Zeitstempel",
-              "sv": "Sista värde tidsstämpel"
+              "sv": "Sista värde tidsstämpel",
+              "nl": "Tijdstempel laatste waarde",
+              "no": "Tidsstempel for siste verdi"
             },
             "example": 1667754000
           },
@@ -317,7 +373,9 @@
             "title": {
               "en": "Last value formatted date",
               "de": "Letzter Wert formatiertes Datum",
-              "sv": "Sista värdet formaterat datum"
+              "sv": "Sista värdet formaterat datum",
+              "nl": "Opgemaakte datum laatste waarde",
+              "no": "Formatert dato for siste verdi"
             },
             "example": "06/11/2022, 19:00:00"
           },
@@ -327,7 +385,9 @@
             "title": {
               "en": "Number of used data points",
               "de": "Anzahl der verwendeten Daten",
-              "sv": "Antal använda datapunkter"
+              "sv": "Antal använda datapunkter",
+              "nl": "Aantal gebruikte datapunten",
+              "no": "Antall brukte datapunkter"
             },
             "example": 1337
           },
@@ -337,7 +397,9 @@
             "title": {
               "en": "Time range",
               "de": "Zeitraum",
-              "sv": "Tidsintervall"
+              "sv": "Tidsintervall",
+              "nl": "Tijdsbereik",
+              "no": "Tidsrom"
             },
             "example": 15
           },
@@ -347,7 +409,9 @@
             "title": {
               "en": "Time unit (minutes, hours, days)",
               "de": "Zeiteinheit (minutes, hours, days)",
-              "sv": "Tidsenhet (minutes, hours, days)"
+              "sv": "Tidsenhet (minutes, hours, days)",
+              "nl": "Tijdseenheid (minutes, hours, days)",
+              "no": "Tidsenhet (minutes, hours, days)"
             },
             "example": "minutes"
           },
@@ -357,7 +421,9 @@
             "title": {
               "en": "Label",
               "de": "Label",
-              "sv": "Etikett"
+              "sv": "Etikett",
+              "nl": "Label",
+              "no": "Etikett"
             },
             "example": "daily"
           }
@@ -370,12 +436,16 @@
         "title": {
           "en": "Check Insight",
           "de": "Überprüfe Einblick",
-          "sv": "Testa Insights-data"
+          "sv": "Testa Insights-data",
+          "nl": "Controleer Insight",
+          "no": "Sjekk Insight"
         },
         "titleFormatted": {
           "en": "Check if [[characteristic]] is [[operator]] [[value]] for the past [[range]] [[unit]] on [[insight]], ignoring values below [[ignoreBelow]] and above [[ignoreAbove]]",
           "de": "Prüfe ob [[characteristic]] [[operator]] [[value]], für die vergangenen [[range]] [[unit]] auf [[insight]], ohne Werte unter [[ignoreBelow]] und über [[ignoreAbove]], ist.",
-          "sv": "Testa om [[characteristic]] för [[insight]] är [[operator]] [[value]] under de senaste [[range]] [[unit]], utan värden under [[ignoreBelow]] och över [[ignoreAbove]]."
+          "sv": "Testa om [[characteristic]] för [[insight]] är [[operator]] [[value]] under de senaste [[range]] [[unit]], utan värden under [[ignoreBelow]] och över [[ignoreAbove]].",
+          "nl": "Controleer of [[characteristic]] van [[insight]] [[operator]] [[value]] is in de afgelopen [[range]] [[unit]], zonder waarden onder [[ignoreBelow]] en boven [[ignoreAbove]]",
+          "no": "Sjekk om [[characteristic]] for [[insight]] er [[operator]] [[value]] de siste [[range]] [[unit]], uten verdier under [[ignoreBelow]] og over [[ignoreAbove]]"
         },
         "args": [
           {
@@ -384,7 +454,9 @@
             "title": {
               "en": "Insight",
               "de": "Einblick",
-              "sv": "Insights-data"
+              "sv": "Insights-data",
+              "nl": "Insight",
+              "no": "Insight"
             }
           },
           {
@@ -393,7 +465,9 @@
             "title": {
               "en": "Time range",
               "de": "Zeitraum",
-              "sv": "Tidsintervall"
+              "sv": "Tidsintervall",
+              "nl": "Tijdsbereik",
+              "no": "Tidsrom"
             },
             "min": 1,
             "value": 15
@@ -404,7 +478,9 @@
             "title": {
               "en": "Time unit",
               "de": "Zeiteinheit",
-              "sv": "Tidsenhet"
+              "sv": "Tidsenhet",
+              "nl": "Tijdseenheid",
+              "no": "Tidsenhet"
             },
             "values": [
               {
@@ -412,7 +488,9 @@
                 "label": {
                   "en": "Minutes",
                   "de": "Minuten",
-                  "sv": "Minuter"
+                  "sv": "Minuter",
+                  "nl": "Minuten",
+                  "no": "Minutter"
                 }
               },
               {
@@ -420,7 +498,9 @@
                 "label": {
                   "en": "Hours",
                   "de": "Stunden",
-                  "sv": "Timmar"
+                  "sv": "Timmar",
+                  "nl": "Uren",
+                  "no": "Timer"
                 }
               },
               {
@@ -428,7 +508,9 @@
                 "label": {
                   "en": "Days",
                   "de": "Tage",
-                  "sv": "Dagar"
+                  "sv": "Dagar",
+                  "nl": "Dagen",
+                  "no": "Dager"
                 }
               }
             ]
@@ -439,7 +521,9 @@
             "title": {
               "en": "Characteristic",
               "de": "Eigenschaft",
-              "sv": "Statistikfunktion"
+              "sv": "Statistikfunktion",
+              "nl": "Kenmerk",
+              "no": "Egenskap"
             },
             "values": [
               {
@@ -447,7 +531,9 @@
                 "label": {
                   "en": "Minimum",
                   "de": "der Minimalwert",
-                  "sv": "Minimivärdet"
+                  "sv": "Minimivärdet",
+                  "nl": "het minimum",
+                  "no": "minimumsverdien"
                 }
               },
               {
@@ -455,7 +541,9 @@
                 "label": {
                   "en": "Maximum",
                   "de": "der Maximalwert",
-                  "sv": "Maximivärdet"
+                  "sv": "Maximivärdet",
+                  "nl": "het maximum",
+                  "no": "maksimumsverdien"
                 }
               },
               {
@@ -463,7 +551,9 @@
                 "label": {
                   "en": "Average",
                   "de": "der Mittelwert",
-                  "sv": "Medelvärdet"
+                  "sv": "Medelvärdet",
+                  "nl": "het gemiddelde",
+                  "no": "gjennomsnittet"
                 }
               },
               {
@@ -471,7 +561,9 @@
                 "label": {
                   "en": "Median",
                   "de": "der Medianwert",
-                  "sv": "Medianvärdet"
+                  "sv": "Medianvärdet",
+                  "nl": "de mediaan",
+                  "no": "medianen"
                 }
               },
               {
@@ -479,7 +571,9 @@
                 "label": {
                   "en": "Trend",
                   "de": "die Tendenz",
-                  "sv": "Trendvärdet"
+                  "sv": "Trendvärdet",
+                  "nl": "de trend",
+                  "no": "trenden"
                 }
               },
               {
@@ -487,7 +581,9 @@
                 "label": {
                   "en": "Standard Deviation",
                   "de": "die Standardabweichung",
-                  "sv": "Standardavvikelsen"
+                  "sv": "Standardavvikelsen",
+                  "nl": "de standaardafwijking",
+                  "no": "standardavviket"
                 }
               }
             ]
@@ -498,7 +594,9 @@
             "title": {
               "en": "Operator",
               "de": "Operator",
-              "sv": "Relation"
+              "sv": "Relation",
+              "nl": "Operator",
+              "no": "Operator"
             },
             "values": [
               {
@@ -506,7 +604,9 @@
                 "label": {
                   "en": "smaller than",
                   "de": "kleiner als",
-                  "sv": "mindre än"
+                  "sv": "mindre än",
+                  "nl": "kleiner dan",
+                  "no": "mindre enn"
                 }
               },
               {
@@ -514,7 +614,9 @@
                 "label": {
                   "en": "smaller than or equals to",
                   "de": "kleiner oder gleich als",
-                  "sv": "mindre än eller lika med"
+                  "sv": "mindre än eller lika med",
+                  "nl": "kleiner dan of gelijk aan",
+                  "no": "mindre enn eller lik"
                 }
               },
               {
@@ -522,7 +624,9 @@
                 "label": {
                   "en": "equal to",
                   "de": "gleich als",
-                  "sv": "lika med"
+                  "sv": "lika med",
+                  "nl": "gelijk aan",
+                  "no": "lik"
                 }
               },
               {
@@ -530,7 +634,9 @@
                 "label": {
                   "en": "not equal to",
                   "de": "nicht gleich als",
-                  "sv": "inte lika med"
+                  "sv": "inte lika med",
+                  "nl": "niet gelijk aan",
+                  "no": "ikke lik"
                 }
               },
               {
@@ -538,7 +644,9 @@
                 "label": {
                   "en": "greater or equal than",
                   "de": "größer oder gleich als",
-                  "sv": "större än eller lika med"
+                  "sv": "större än eller lika med",
+                  "nl": "groter dan of gelijk aan",
+                  "no": "større enn eller lik"
                 }
               },
               {
@@ -546,7 +654,9 @@
                 "label": {
                   "en": "greater than",
                   "de": "größer als",
-                  "sv": "större än"
+                  "sv": "större än",
+                  "nl": "groter dan",
+                  "no": "større enn"
                 }
               }
             ]
@@ -557,7 +667,9 @@
             "title": {
               "en": "Value",
               "de": "Wert",
-              "sv": "Värde"
+              "sv": "Värde",
+              "nl": "Waarde",
+              "no": "Verdi"
             }
           },
           {
@@ -566,12 +678,16 @@
             "title": {
               "en": "Ignore values below",
               "de": "Werte ignorieren unter",
-              "sv": "Ignorera värden under"
+              "sv": "Ignorera värden under",
+              "nl": "Negeer waarden onder",
+              "no": "Ignorer verdier under"
             },
             "placeholder": {
               "en": "Optional",
               "de": "Optional",
-              "sv": "Valfri"
+              "sv": "Valfri",
+              "nl": "Optioneel",
+              "no": "Valgfritt"
             },
             "required": false
           },
@@ -581,12 +697,16 @@
             "title": {
               "en": "Ignore values above",
               "de": "Werte ignorieren über",
-              "sv": "Ignorera värden över"
+              "sv": "Ignorera värden över",
+              "nl": "Negeer waarden boven",
+              "no": "Ignorer verdier over"
             },
             "placeholder": {
               "en": "Optional",
               "de": "Optional",
-              "sv": "Valfri"
+              "sv": "Valfri",
+              "nl": "Optioneel",
+              "no": "Valgfritt"
             },
             "required": false
           }
@@ -597,12 +717,16 @@
         "title": {
           "en": "Check Insight Percentile",
           "de": "Überprüfe Einblick Perzentil",
-          "sv": "Testa percentilen på Insights-data"
+          "sv": "Testa percentilen på Insights-data",
+          "nl": "Controleer Insight-percentiel",
+          "no": "Sjekk Insight-persentil"
         },
         "titleFormatted": {
           "en": "Check if [[percent]] of the values of [[insight]] are [[operator]] [[value]] for the past [[range]] [[unit]], ignoring values below [[ignoreBelow]] and above [[ignoreAbove]]",
           "de": "Prüfe ob [[percent]] der Werte von [[insight]] [[operator]] [[value]], für die vergangenen [[range]] [[unit]], ohne Werte unter [[ignoreBelow]] und über [[ignoreAbove]], sind.",
-          "sv": "Testa om [[percent]] för [[insight]] är [[operator]] [[value]] under de senaste [[range]] [[unit]], utan värden under [[ignoreBelow]] och över [[ignoreAbove]]"
+          "sv": "Testa om [[percent]] för [[insight]] är [[operator]] [[value]] under de senaste [[range]] [[unit]], utan värden under [[ignoreBelow]] och över [[ignoreAbove]]",
+          "nl": "Controleer of [[percent]] van de waarden van [[insight]] [[operator]] [[value]] is in de afgelopen [[range]] [[unit]], zonder waarden onder [[ignoreBelow]] en boven [[ignoreAbove]]",
+          "no": "Sjekk om [[percent]] av verdiene for [[insight]] er [[operator]] [[value]] de siste [[range]] [[unit]], uten verdier under [[ignoreBelow]] og over [[ignoreAbove]]"
         },
         "args": [
           {
@@ -611,7 +735,9 @@
             "title": {
               "en": "Insight",
               "de": "Einblick",
-              "sv": "Insights-data"
+              "sv": "Insights-data",
+              "nl": "Insight",
+              "no": "Insight"
             }
           },
           {
@@ -620,7 +746,9 @@
             "title": {
               "en": "Time range",
               "de": "Zeitraum",
-              "sv": "Tidsintervall"
+              "sv": "Tidsintervall",
+              "nl": "Tijdsbereik",
+              "no": "Tidsrom"
             },
             "min": 1,
             "value": 15
@@ -631,7 +759,9 @@
             "title": {
               "en": "Time unit",
               "de": "Zeiteinheit",
-              "sv": "Tidsenhet"
+              "sv": "Tidsenhet",
+              "nl": "Tijdseenheid",
+              "no": "Tidsenhet"
             },
             "values": [
               {
@@ -639,7 +769,9 @@
                 "label": {
                   "en": "Minutes",
                   "de": "Minuten",
-                  "sv": "Minuter"
+                  "sv": "Minuter",
+                  "nl": "Minuten",
+                  "no": "Minutter"
                 }
               },
               {
@@ -647,7 +779,9 @@
                 "label": {
                   "en": "Hours",
                   "de": "Stunden",
-                  "sv": "Timmar"
+                  "sv": "Timmar",
+                  "nl": "Uren",
+                  "no": "Timer"
                 }
               },
               {
@@ -655,7 +789,9 @@
                 "label": {
                   "en": "Days",
                   "de": "Tage",
-                  "sv": "Dagar"
+                  "sv": "Dagar",
+                  "nl": "Dagen",
+                  "no": "Dager"
                 }
               }
             ]
@@ -666,7 +802,9 @@
             "title": {
               "en": "Percent",
               "de": "Prozent",
-              "sv": "Procent"
+              "sv": "Procent",
+              "nl": "Procent",
+              "no": "Prosent"
             },
             "min": 0,
             "max": 100,
@@ -680,7 +818,9 @@
             "title": {
               "en": "Operator",
               "de": "Operator",
-              "sv": "Relation"
+              "sv": "Relation",
+              "nl": "Operator",
+              "no": "Operator"
             },
             "values": [
               {
@@ -688,7 +828,9 @@
                 "label": {
                   "en": "smaller than",
                   "de": "kleiner als",
-                  "sv": "mindre än"
+                  "sv": "mindre än",
+                  "nl": "kleiner dan",
+                  "no": "mindre enn"
                 }
               },
               {
@@ -696,7 +838,9 @@
                 "label": {
                   "en": "smaller than or equals to",
                   "de": "kleiner oder gleich als",
-                  "sv": "mindre än eller lika med"
+                  "sv": "mindre än eller lika med",
+                  "nl": "kleiner dan of gelijk aan",
+                  "no": "mindre enn eller lik"
                 }
               },
               {
@@ -704,7 +848,9 @@
                 "label": {
                   "en": "equal to",
                   "de": "gleich als",
-                  "sv": "lika med"
+                  "sv": "lika med",
+                  "nl": "gelijk aan",
+                  "no": "lik"
                 }
               },
               {
@@ -712,7 +858,9 @@
                 "label": {
                   "en": "not equal to",
                   "de": "nicht gleich als",
-                  "sv": "inte lika med"
+                  "sv": "inte lika med",
+                  "nl": "niet gelijk aan",
+                  "no": "ikke lik"
                 }
               },
               {
@@ -720,7 +868,9 @@
                 "label": {
                   "en": "greater or equal than",
                   "de": "größer oder gleich als",
-                  "sv": "större än eller lika med"
+                  "sv": "större än eller lika med",
+                  "nl": "groter dan of gelijk aan",
+                  "no": "større enn eller lik"
                 }
               },
               {
@@ -728,7 +878,9 @@
                 "label": {
                   "en": "greater than",
                   "de": "größer als",
-                  "sv": "större än"
+                  "sv": "större än",
+                  "nl": "groter dan",
+                  "no": "større enn"
                 }
               }
             ]
@@ -739,7 +891,9 @@
             "title": {
               "en": "Value",
               "de": "Wert",
-              "sv": "Värde"
+              "sv": "Värde",
+              "nl": "Waarde",
+              "no": "Verdi"
             }
           },
           {
@@ -748,12 +902,16 @@
             "title": {
               "en": "Ignore values below",
               "de": "Werte ignorieren unter",
-              "sv": "Ignorera värden under"
+              "sv": "Ignorera värden under",
+              "nl": "Negeer waarden onder",
+              "no": "Ignorer verdier under"
             },
             "placeholder": {
               "en": "Optional",
               "de": "Optional",
-              "sv": "Valfri"
+              "sv": "Valfri",
+              "nl": "Optioneel",
+              "no": "Valgfritt"
             },
             "required": false
           },
@@ -763,12 +921,16 @@
             "title": {
               "en": "Ignore values above",
               "de": "Werte ignorieren über",
-              "sv": "Ignorera värden över"
+              "sv": "Ignorera värden över",
+              "nl": "Negeer waarden boven",
+              "no": "Ignorer verdier over"
             },
             "placeholder": {
               "en": "Optional",
               "de": "Optional",
-              "sv": "Valfri"
+              "sv": "Valfri",
+              "nl": "Optioneel",
+              "no": "Valgfritt"
             },
             "required": false
           }
@@ -781,13 +943,17 @@
         "title": {
           "en": "Calculate percentage",
           "de": "Prozentualen Anteil berechnen",
-          "sv": "Beräkna procent"
+          "sv": "Beräkna procent",
+          "nl": "Bereken percentage",
+          "no": "Beregn prosentandel"
         },
         "highlight": true,
         "titleFormatted": {
           "en": "Calculate percentage for [[insight]] in time period [[range]] [[unit]], ignoring values below [[ignoreBelow]] and above [[ignoreAbove]]. If the value [[operator]] as [[value]].",
           "de": "Berechne prozentualen Anteil für [[insight]] in der Zeitspanne [[range]] [[unit]], ohne Werte unter [[ignoreBelow]] und über [[ignoreAbove]]. Wenn der Wert [[operator]] als [[value]].",
-          "sv": "Beräkna procent för [[insight]] i tidsperiod [[range]] [[unit]], utan värden under [[ignoreBelow]] och över [[ignoreAbove]]. Om värdet [[operator]] som [[value]]."
+          "sv": "Beräkna procent för [[insight]] i tidsperiod [[range]] [[unit]], utan värden under [[ignoreBelow]] och över [[ignoreAbove]]. Om värdet [[operator]] som [[value]].",
+          "nl": "Bereken het percentage voor [[insight]] in de periode [[range]] [[unit]], zonder waarden onder [[ignoreBelow]] en boven [[ignoreAbove]]. Als de waarde [[operator]] [[value]] is.",
+          "no": "Beregn prosentandelen for [[insight]] i tidsrommet [[range]] [[unit]], uten verdier under [[ignoreBelow]] og over [[ignoreAbove]]. Hvis verdien er [[operator]] [[value]]."
         },
         "args": [
           {
@@ -796,7 +962,9 @@
             "title": {
               "en": "Insight",
               "de": "Einblick",
-              "sv": "Insights-data"
+              "sv": "Insights-data",
+              "nl": "Insight",
+              "no": "Insight"
             }
           },
           {
@@ -805,7 +973,9 @@
             "title": {
               "en": "Time range",
               "de": "Zeitraum",
-              "sv": "Tidsintervall"
+              "sv": "Tidsintervall",
+              "nl": "Tijdsbereik",
+              "no": "Tidsrom"
             },
             "min": 1,
             "value": 15
@@ -816,7 +986,9 @@
             "title": {
               "en": "Time unit",
               "de": "Zeiteinheit",
-              "sv": "Tidsenhet"
+              "sv": "Tidsenhet",
+              "nl": "Tijdseenheid",
+              "no": "Tidsenhet"
             },
             "values": [
               {
@@ -824,7 +996,9 @@
                 "label": {
                   "en": "Minutes",
                   "de": "Minuten",
-                  "sv": "Minuter"
+                  "sv": "Minuter",
+                  "nl": "Minuten",
+                  "no": "Minutter"
                 }
               },
               {
@@ -832,7 +1006,9 @@
                 "label": {
                   "en": "Hours",
                   "de": "Stunden",
-                  "sv": "Timmar"
+                  "sv": "Timmar",
+                  "nl": "Uren",
+                  "no": "Timer"
                 }
               },
               {
@@ -840,7 +1016,9 @@
                 "label": {
                   "en": "Days",
                   "de": "Tage",
-                  "sv": "Dagar"
+                  "sv": "Dagar",
+                  "nl": "Dagen",
+                  "no": "Dager"
                 }
               }
             ]
@@ -851,7 +1029,9 @@
             "title": {
               "en": "Operator",
               "de": "Operator",
-              "sv": "Relation"
+              "sv": "Relation",
+              "nl": "Operator",
+              "no": "Operator"
             },
             "values": [
               {
@@ -859,7 +1039,9 @@
                 "label": {
                   "en": "smaller than",
                   "de": "kleiner als",
-                  "sv": "mindre än"
+                  "sv": "mindre än",
+                  "nl": "kleiner dan",
+                  "no": "mindre enn"
                 }
               },
               {
@@ -867,7 +1049,9 @@
                 "label": {
                   "en": "smaller than or equals to",
                   "de": "kleiner oder gleich als",
-                  "sv": "mindre än eller lika med"
+                  "sv": "mindre än eller lika med",
+                  "nl": "kleiner dan of gelijk aan",
+                  "no": "mindre enn eller lik"
                 }
               },
               {
@@ -875,7 +1059,9 @@
                 "label": {
                   "en": "equal to",
                   "de": "gleich als",
-                  "sv": "lika med"
+                  "sv": "lika med",
+                  "nl": "gelijk aan",
+                  "no": "lik"
                 }
               },
               {
@@ -883,7 +1069,9 @@
                 "label": {
                   "en": "not equal to",
                   "de": "nicht gleich als",
-                  "sv": "inte lika med"
+                  "sv": "inte lika med",
+                  "nl": "niet gelijk aan",
+                  "no": "ikke lik"
                 }
               },
               {
@@ -891,7 +1079,9 @@
                 "label": {
                   "en": "greater or equal than",
                   "de": "größer oder gleich als",
-                  "sv": "större än eller lika med"
+                  "sv": "större än eller lika med",
+                  "nl": "groter dan of gelijk aan",
+                  "no": "større enn eller lik"
                 }
               },
               {
@@ -899,7 +1089,9 @@
                 "label": {
                   "en": "greater than",
                   "de": "größer als",
-                  "sv": "större än"
+                  "sv": "större än",
+                  "nl": "groter dan",
+                  "no": "større enn"
                 }
               }
             ]
@@ -910,7 +1102,9 @@
             "title": {
               "en": "Value",
               "de": "Wert",
-              "sv": "Värde"
+              "sv": "Värde",
+              "nl": "Waarde",
+              "no": "Verdi"
             }
           },
           {
@@ -919,12 +1113,16 @@
             "title": {
               "en": "Ignore values below",
               "de": "Werte ignorieren unter",
-              "sv": "Ignorera värden under"
+              "sv": "Ignorera värden under",
+              "nl": "Negeer waarden onder",
+              "no": "Ignorer verdier under"
             },
             "placeholder": {
               "en": "Optional",
               "de": "Optional",
-              "sv": "Valfri"
+              "sv": "Valfri",
+              "nl": "Optioneel",
+              "no": "Valgfritt"
             },
             "required": false
           },
@@ -934,12 +1132,16 @@
             "title": {
               "en": "Ignore values above",
               "de": "Werte ignorieren über",
-              "sv": "Ignorera värden över"
+              "sv": "Ignorera värden över",
+              "nl": "Negeer waarden boven",
+              "no": "Ignorer verdier over"
             },
             "placeholder": {
               "en": "Optional",
               "de": "Optional",
-              "sv": "Valfri"
+              "sv": "Valfri",
+              "nl": "Optioneel",
+              "no": "Valgfritt"
             },
             "required": false
           }
@@ -951,7 +1153,9 @@
             "title": {
               "en": "Percent",
               "de": "Prozent",
-              "sv": "Procent"
+              "sv": "Procent",
+              "nl": "Procent",
+              "no": "Prosent"
             },
             "example": 50
           },
@@ -961,7 +1165,9 @@
             "title": {
               "en": "Number of used data points",
               "de": "Anzahl der verwendeten Daten",
-              "sv": "Antal använda datapunkter"
+              "sv": "Antal använda datapunkter",
+              "nl": "Aantal gebruikte datapunten",
+              "no": "Antall brukte datapunkter"
             },
             "example": 1337
           }
@@ -972,18 +1178,24 @@
         "title": {
           "en": "Calculate percentile",
           "de": "Perzentil berechnen",
-          "sv": "Beräkna percentilen"
+          "sv": "Beräkna percentilen",
+          "nl": "Bereken percentiel",
+          "no": "Beregn persentil"
         },
         "highlight": true,
         "hint": {
           "en": "To use the results you need to use the 'Percentile calculated'-WHEN card. Passing in 50% as an argument will return the median, while 25% and 75% will return the first and third quartiles respectively.",
           "de": "Um die Ergebnisse zu verwenden, müssen Sie die Wenn-Karte „Perzentil berechnet“ verwenden. Wenn Sie 50 % als Argument übergeben, wird der Median zurückgegeben, während 25 % und 75 % das erste bzw. dritte Quartil zurückgeben.",
-          "sv": "Använd NÄR-kortet 'Percentilen beräknad' i ett annat flöde för att få resultatet av beräkningen. Om man använder argumentet '50%' blir resultatet medianvärdet och man använder '25%' eller '75%' får man första respektive tredje kvartilen som resultat."
+          "sv": "Använd NÄR-kortet 'Percentilen beräknad' i ett annat flöde för att få resultatet av beräkningen. Om man använder argumentet '50%' blir resultatet medianvärdet och man använder '25%' eller '75%' får man första respektive tredje kvartilen som resultat.",
+          "nl": "Gebruik de ALS-kaart 'Percentiel berekend' om de resultaten te gebruiken. Met 50% als argument krijg je de mediaan, met 25% en 75% respectievelijk het eerste en het derde kwartiel.",
+          "no": "Bruk NÅR-kortet 'Persentil beregnet' for å bruke resultatene. Med 50 % som argument får du medianen, mens 25 % og 75 % gir henholdsvis første og tredje kvartil."
         },
         "titleFormatted": {
           "en": "Calculate percentile of [[percent]] for [[insight]] based on the last [[range]] [[unit]], ignoring values below [[ignoreBelow]] and above [[ignoreAbove]], label [[label]]",
           "de": "Berechne Perzentil von [[percent]] für [[insight]] basierend auf die letzten [[range]] [[unit]], ohne Werte unter [[ignoreBelow]] und über [[ignoreAbove]], Label [[label]]",
-          "sv": "Beräkna percentilen av [[percent]] för [[insight]] baserat på senaste [[range]] [[unit]], utan värden under [[ignoreBelow]] och över [[ignoreAbove]], etikett [[label]]"
+          "sv": "Beräkna percentilen av [[percent]] för [[insight]] baserat på senaste [[range]] [[unit]], utan värden under [[ignoreBelow]] och över [[ignoreAbove]], etikett [[label]]",
+          "nl": "Bereken het percentiel van [[percent]] voor [[insight]] op basis van de laatste [[range]] [[unit]], zonder waarden onder [[ignoreBelow]] en boven [[ignoreAbove]], label [[label]]",
+          "no": "Beregn persentilen på [[percent]] for [[insight]] basert på de siste [[range]] [[unit]], uten verdier under [[ignoreBelow]] og over [[ignoreAbove]], etikett [[label]]"
         },
         "args": [
           {
@@ -992,7 +1204,9 @@
             "title": {
               "en": "Insight",
               "de": "Einblick",
-              "sv": "Insights-data"
+              "sv": "Insights-data",
+              "nl": "Insight",
+              "no": "Insight"
             }
           },
           {
@@ -1001,7 +1215,9 @@
             "title": {
               "en": "Time range",
               "de": "Zeitraum",
-              "sv": "Tidsintervall"
+              "sv": "Tidsintervall",
+              "nl": "Tijdsbereik",
+              "no": "Tidsrom"
             },
             "min": 1,
             "value": 15
@@ -1012,7 +1228,9 @@
             "title": {
               "en": "Time unit",
               "de": "Zeiteinheit",
-              "sv": "Tidsenhet"
+              "sv": "Tidsenhet",
+              "nl": "Tijdseenheid",
+              "no": "Tidsenhet"
             },
             "values": [
               {
@@ -1020,7 +1238,9 @@
                 "label": {
                   "en": "Minutes",
                   "de": "Minuten",
-                  "sv": "Minuter"
+                  "sv": "Minuter",
+                  "nl": "Minuten",
+                  "no": "Minutter"
                 }
               },
               {
@@ -1028,7 +1248,9 @@
                 "label": {
                   "en": "Hours",
                   "de": "Stunden",
-                  "sv": "Timmar"
+                  "sv": "Timmar",
+                  "nl": "Uren",
+                  "no": "Timer"
                 }
               },
               {
@@ -1036,7 +1258,9 @@
                 "label": {
                   "en": "Days",
                   "de": "Tage",
-                  "sv": "Dagar"
+                  "sv": "Dagar",
+                  "nl": "Dagen",
+                  "no": "Dager"
                 }
               }
             ]
@@ -1047,7 +1271,9 @@
             "title": {
               "en": "Percent",
               "de": "Prozent",
-              "sv": "Procent"
+              "sv": "Procent",
+              "nl": "Procent",
+              "no": "Prosent"
             },
             "min": 0,
             "max": 100,
@@ -1061,12 +1287,16 @@
             "title": {
               "en": "Ignore values below",
               "de": "Werte ignorieren unter",
-              "sv": "Ignorera värden under"
+              "sv": "Ignorera värden under",
+              "nl": "Negeer waarden onder",
+              "no": "Ignorer verdier under"
             },
             "placeholder": {
               "en": "Optional",
               "de": "Optional",
-              "sv": "Valfri"
+              "sv": "Valfri",
+              "nl": "Optioneel",
+              "no": "Valgfritt"
             },
             "required": false
           },
@@ -1076,12 +1306,16 @@
             "title": {
               "en": "Ignore values above",
               "de": "Werte ignorieren über",
-              "sv": "Ignorera värden över"
+              "sv": "Ignorera värden över",
+              "nl": "Negeer waarden boven",
+              "no": "Ignorer verdier over"
             },
             "placeholder": {
               "en": "Optional",
               "de": "Optional",
-              "sv": "Valfri"
+              "sv": "Valfri",
+              "nl": "Optioneel",
+              "no": "Valgfritt"
             },
             "required": false
           },
@@ -1091,12 +1325,16 @@
             "title": {
               "en": "Label",
               "de": "Label",
-              "sv": "Etikett"
+              "sv": "Etikett",
+              "nl": "Label",
+              "no": "Etikett"
             },
             "placeholder": {
               "en": "Optional, e.g. daily",
               "de": "Optional, z.B. täglich",
-              "sv": "Valfri, t.ex. daglig"
+              "sv": "Valfri, t.ex. daglig",
+              "nl": "Optioneel, bijv. dagelijks",
+              "no": "Valgfritt, f.eks. daglig"
             },
             "required": false
           }
@@ -1108,7 +1346,9 @@
             "title": {
               "en": "Value",
               "de": "Wert",
-              "sv": "Värde"
+              "sv": "Värde",
+              "nl": "Waarde",
+              "no": "Verdi"
             },
             "example": 25.3
           },
@@ -1118,7 +1358,9 @@
             "title": {
               "en": "Percent",
               "de": "Prozent",
-              "sv": "Procent"
+              "sv": "Procent",
+              "nl": "Procent",
+              "no": "Prosent"
             },
             "example": 50
           },
@@ -1128,7 +1370,9 @@
             "title": {
               "en": "Number of used data points",
               "de": "Anzahl der verwendeten Daten",
-              "sv": "Antal använda datapunkter"
+              "sv": "Antal använda datapunkter",
+              "nl": "Aantal gebruikte datapunten",
+              "no": "Antall brukte datapunkter"
             },
             "example": 1337
           }
@@ -1139,17 +1383,23 @@
         "title": {
           "en": "Calculate percentile",
           "de": "Perzentil berechnen",
-          "sv": "Beräkna percentilen"
+          "sv": "Beräkna percentilen",
+          "nl": "Bereken percentiel",
+          "no": "Beregn persentil"
         },
         "hint": {
           "en": "To use the results you need to use the 'Percentile calculated'-WHEN card. Passing in 50% as an argument will return the median, while 25% and 75% will return the first and third quartiles respectively.",
           "de": "Um die Ergebnisse zu verwenden, müssen Sie die Wenn-Karte „Perzentil berechnet“ verwenden. Wenn Sie 50 % als Argument übergeben, wird der Median zurückgegeben, während 25 % und 75 % das erste bzw. dritte Quartil zurückgeben.",
-          "sv": "Använd NÄR-kortet 'Percentilen beräknad' i ett annat flöde för att få resultatet av beräkningen. Om man använder argumentet '50%' blir resultatet medianvärdet och man använder '25%' eller '75%' får man första respektive tredje kvartilen som resultat."
+          "sv": "Använd NÄR-kortet 'Percentilen beräknad' i ett annat flöde för att få resultatet av beräkningen. Om man använder argumentet '50%' blir resultatet medianvärdet och man använder '25%' eller '75%' får man första respektive tredje kvartilen som resultat.",
+          "nl": "Gebruik de ALS-kaart 'Percentiel berekend' om de resultaten te gebruiken. Met 50% als argument krijg je de mediaan, met 25% en 75% respectievelijk het eerste en het derde kwartiel.",
+          "no": "Bruk NÅR-kortet 'Persentil beregnet' for å bruke resultatene. Med 50 % som argument får du medianen, mens 25 % og 75 % gir henholdsvis første og tredje kvartil."
         },
         "titleFormatted": {
           "en": "Calculate percentile of [[percent]] for [[insight]] based on the last [[range]] [[unit]], ignoring values below [[ignoreBelow]] and above [[ignoreAbove]], label [[label]]",
           "de": "Berechne Perzentil von [[percent]] für [[insight]] basierend auf die letzten [[range]] [[unit]], ohne Werte unter [[ignoreBelow]] und über [[ignoreAbove]], Label [[label]]",
-          "sv": "Beräkna percentilen av [[percent]] för [[insight]] baserat på senaste [[range]] [[unit]], utan värden under [[ignoreBelow]] och över [[ignoreAbove]], etikett [[label]]"
+          "sv": "Beräkna percentilen av [[percent]] för [[insight]] baserat på senaste [[range]] [[unit]], utan värden under [[ignoreBelow]] och över [[ignoreAbove]], etikett [[label]]",
+          "nl": "Bereken het percentiel van [[percent]] voor [[insight]] op basis van de laatste [[range]] [[unit]], zonder waarden onder [[ignoreBelow]] en boven [[ignoreAbove]], label [[label]]",
+          "no": "Beregn persentilen på [[percent]] for [[insight]] basert på de siste [[range]] [[unit]], uten verdier under [[ignoreBelow]] og over [[ignoreAbove]], etikett [[label]]"
         },
         "args": [
           {
@@ -1158,7 +1408,9 @@
             "title": {
               "en": "Insight",
               "de": "Einblick",
-              "sv": "Insights-data"
+              "sv": "Insights-data",
+              "nl": "Insight",
+              "no": "Insight"
             }
           },
           {
@@ -1167,7 +1419,9 @@
             "title": {
               "en": "Time range",
               "de": "Zeitraum",
-              "sv": "Tidsintervall"
+              "sv": "Tidsintervall",
+              "nl": "Tijdsbereik",
+              "no": "Tidsrom"
             },
             "min": 1,
             "value": 15
@@ -1178,7 +1432,9 @@
             "title": {
               "en": "Time unit",
               "de": "Zeiteinheit",
-              "sv": "Tidsenhet"
+              "sv": "Tidsenhet",
+              "nl": "Tijdseenheid",
+              "no": "Tidsenhet"
             },
             "values": [
               {
@@ -1186,7 +1442,9 @@
                 "label": {
                   "en": "Minutes",
                   "de": "Minuten",
-                  "sv": "Minuter"
+                  "sv": "Minuter",
+                  "nl": "Minuten",
+                  "no": "Minutter"
                 }
               },
               {
@@ -1194,7 +1452,9 @@
                 "label": {
                   "en": "Hours",
                   "de": "Stunden",
-                  "sv": "Timmar"
+                  "sv": "Timmar",
+                  "nl": "Uren",
+                  "no": "Timer"
                 }
               },
               {
@@ -1202,7 +1462,9 @@
                 "label": {
                   "en": "Days",
                   "de": "Tage",
-                  "sv": "Dagar"
+                  "sv": "Dagar",
+                  "nl": "Dagen",
+                  "no": "Dager"
                 }
               }
             ]
@@ -1213,7 +1475,9 @@
             "title": {
               "en": "Percent",
               "de": "Prozent",
-              "sv": "Procent"
+              "sv": "Procent",
+              "nl": "Procent",
+              "no": "Prosent"
             },
             "min": 0,
             "max": 100,
@@ -1227,12 +1491,16 @@
             "title": {
               "en": "Ignore values below",
               "de": "Werte ignorieren unter",
-              "sv": "Ignorera värden under"
+              "sv": "Ignorera värden under",
+              "nl": "Negeer waarden onder",
+              "no": "Ignorer verdier under"
             },
             "placeholder": {
               "en": "Optional",
               "de": "Optional",
-              "sv": "Valfri"
+              "sv": "Valfri",
+              "nl": "Optioneel",
+              "no": "Valgfritt"
             },
             "required": false
           },
@@ -1242,12 +1510,16 @@
             "title": {
               "en": "Ignore values above",
               "de": "Werte ignorieren über",
-              "sv": "Ignorera värden över"
+              "sv": "Ignorera värden över",
+              "nl": "Negeer waarden boven",
+              "no": "Ignorer verdier over"
             },
             "placeholder": {
               "en": "Optional",
               "de": "Optional",
-              "sv": "Valfri"
+              "sv": "Valfri",
+              "nl": "Optioneel",
+              "no": "Valgfritt"
             },
             "required": false
           },
@@ -1257,12 +1529,16 @@
             "title": {
               "en": "Label",
               "de": "Label",
-              "sv": "Etikett"
+              "sv": "Etikett",
+              "nl": "Label",
+              "no": "Etikett"
             },
             "placeholder": {
               "en": "Optional, e.g. daily",
               "de": "Optional, z.B. täglich",
-              "sv": "Valfri, t.ex. daglig"
+              "sv": "Valfri, t.ex. daglig",
+              "nl": "Optioneel, bijv. dagelijks",
+              "no": "Valgfritt, f.eks. daglig"
             },
             "required": false
           }
@@ -1273,18 +1549,24 @@
         "title": {
           "en": "Calculate trend",
           "de": "Tendenz berechnen",
-          "sv": "Beräkna trenden"
+          "sv": "Beräkna trenden",
+          "nl": "Bereken trend",
+          "no": "Beregn trend"
         },
         "highlight": true,
         "hint": {
           "en": "To use the results you need to use the 'Trend calculated'-WHEN card.",
           "de": "Um die Ergebnisse zu verwenden, müssen Sie die Wenn-Karte „Tendenz berechnet“ verwenden.",
-          "sv": "Genom att använda NÄR-kortet 'Trend beräknad' får man resultatet av beräkningen."
+          "sv": "Genom att använda NÄR-kortet 'Trend beräknad' får man resultatet av beräkningen.",
+          "nl": "Gebruik de ALS-kaart 'Trend berekend' om de resultaten te gebruiken.",
+          "no": "Bruk NÅR-kortet 'Trend beregnet' for å bruke resultatene."
         },
         "titleFormatted": {
           "en": "Calculate trend for [[insight]] based on the last [[range]] [[unit]], ignoring values below [[ignoreBelow]] and above [[ignoreAbove]], label [[label]]",
           "de": "Berechne Tendenz für [[insight]] basierend auf die letzten [[range]] [[unit]], ohne Werte unter [[ignoreBelow]] und über [[ignoreAbove]], Label [[label]]",
-          "sv": "Beräkna trenden för [[insight]] baserat på de senaste [[range]] [[unit]], utan värden under [[ignoreBelow]] och över [[ignoreAbove]], etikett [[label]]"
+          "sv": "Beräkna trenden för [[insight]] baserat på de senaste [[range]] [[unit]], utan värden under [[ignoreBelow]] och över [[ignoreAbove]], etikett [[label]]",
+          "nl": "Bereken de trend voor [[insight]] op basis van de laatste [[range]] [[unit]], zonder waarden onder [[ignoreBelow]] en boven [[ignoreAbove]], label [[label]]",
+          "no": "Beregn trenden for [[insight]] basert på de siste [[range]] [[unit]], uten verdier under [[ignoreBelow]] og over [[ignoreAbove]], etikett [[label]]"
         },
         "args": [
           {
@@ -1293,7 +1575,9 @@
             "title": {
               "en": "Insight",
               "de": "Einblick",
-              "sv": "Insights-data"
+              "sv": "Insights-data",
+              "nl": "Insight",
+              "no": "Insight"
             }
           },
           {
@@ -1302,7 +1586,9 @@
             "title": {
               "en": "Time range",
               "de": "Zeitraum",
-              "sv": "Tidsintervall"
+              "sv": "Tidsintervall",
+              "nl": "Tijdsbereik",
+              "no": "Tidsrom"
             },
             "min": 1,
             "value": 15
@@ -1313,7 +1599,9 @@
             "title": {
               "en": "Time unit",
               "de": "Zeiteinheit",
-              "sv": "Tidsenhet"
+              "sv": "Tidsenhet",
+              "nl": "Tijdseenheid",
+              "no": "Tidsenhet"
             },
             "values": [
               {
@@ -1321,7 +1609,9 @@
                 "label": {
                   "en": "Minutes",
                   "de": "Minuten",
-                  "sv": "Minuter"
+                  "sv": "Minuter",
+                  "nl": "Minuten",
+                  "no": "Minutter"
                 }
               },
               {
@@ -1329,7 +1619,9 @@
                 "label": {
                   "en": "Hours",
                   "de": "Stunden",
-                  "sv": "Timmar"
+                  "sv": "Timmar",
+                  "nl": "Uren",
+                  "no": "Timer"
                 }
               },
               {
@@ -1337,7 +1629,9 @@
                 "label": {
                   "en": "Days",
                   "de": "Tage",
-                  "sv": "Dagar"
+                  "sv": "Dagar",
+                  "nl": "Dagen",
+                  "no": "Dager"
                 }
               }
             ]
@@ -1348,12 +1642,16 @@
             "title": {
               "en": "Ignore values below",
               "de": "Werte ignorieren unter",
-              "sv": "Ignorera värden under"
+              "sv": "Ignorera värden under",
+              "nl": "Negeer waarden onder",
+              "no": "Ignorer verdier under"
             },
             "placeholder": {
               "en": "Optional",
               "de": "Optional",
-              "sv": "Valfri"
+              "sv": "Valfri",
+              "nl": "Optioneel",
+              "no": "Valgfritt"
             },
             "required": false
           },
@@ -1363,12 +1661,16 @@
             "title": {
               "en": "Ignore values above",
               "de": "Werte ignorieren über",
-              "sv": "Ignorera värden över"
+              "sv": "Ignorera värden över",
+              "nl": "Negeer waarden boven",
+              "no": "Ignorer verdier over"
             },
             "placeholder": {
               "en": "Optional",
               "de": "Optional",
-              "sv": "Valfri"
+              "sv": "Valfri",
+              "nl": "Optioneel",
+              "no": "Valgfritt"
             },
             "required": false
           },
@@ -1378,12 +1680,16 @@
             "title": {
               "en": "Label",
               "de": "Label",
-              "sv": "Etikett"
+              "sv": "Etikett",
+              "nl": "Label",
+              "no": "Etikett"
             },
             "placeholder": {
               "en": "Optional, e.g. daily",
               "de": "Optional, z.B. täglich",
-              "sv": "Valfri, t.ex. daglig"
+              "sv": "Valfri, t.ex. daglig",
+              "nl": "Optioneel, bijv. dagelijks",
+              "no": "Valgfritt, f.eks. daglig"
             },
             "required": false
           }
@@ -1395,7 +1701,9 @@
             "title": {
               "en": "Minimum Value",
               "de": "Minimalwert",
-              "sv": "Minimivärde"
+              "sv": "Minimivärde",
+              "nl": "Minimumwaarde",
+              "no": "Minimumsverdi"
             },
             "example": -1337
           },
@@ -1405,7 +1713,9 @@
             "title": {
               "en": "Maximum Value",
               "de": "Maximalwert",
-              "sv": "Maximivärde"
+              "sv": "Maximivärde",
+              "nl": "Maximumwaarde",
+              "no": "Maksimumsverdi"
             },
             "example": 1337
           },
@@ -1415,7 +1725,9 @@
             "title": {
               "en": "Average Value",
               "de": "Mittelwert",
-              "sv": "Medelvärde"
+              "sv": "Medelvärde",
+              "nl": "Gemiddelde waarde",
+              "no": "Gjennomsnittsverdi"
             },
             "example": 668.5
           },
@@ -1425,7 +1737,9 @@
             "title": {
               "en": "Median",
               "de": "Median",
-              "sv": "Medianvärde"
+              "sv": "Medianvärde",
+              "nl": "Mediaan",
+              "no": "Median"
             },
             "example": 668.5
           },
@@ -1435,7 +1749,9 @@
             "title": {
               "en": "Standard Deviation",
               "de": "Standardabweichung",
-              "sv": "Standardavvikelse"
+              "sv": "Standardavvikelse",
+              "nl": "Standaardafwijking",
+              "no": "Standardavvik"
             },
             "example": 13.37
           },
@@ -1445,7 +1761,9 @@
             "title": {
               "en": "Trend",
               "de": "Tendenz",
-              "sv": "Trendvärde"
+              "sv": "Trendvärde",
+              "nl": "Trend",
+              "no": "Trend"
             },
             "example": 1.337
           },
@@ -1455,7 +1773,9 @@
             "title": {
               "en": "Trend direction",
               "de": "Tendenzrichtung",
-              "sv": "Trendriktning"
+              "sv": "Trendriktning",
+              "nl": "Trendrichting",
+              "no": "Trendretning"
             },
             "example": "up"
           },
@@ -1465,7 +1785,9 @@
             "title": {
               "en": "First value",
               "de": "Erster Wert",
-              "sv": "Första värdet"
+              "sv": "Första värdet",
+              "nl": "Eerste waarde",
+              "no": "Første verdi"
             },
             "example": 1
           },
@@ -1475,7 +1797,9 @@
             "title": {
               "en": "First value timestamp",
               "de": "Erster Wert Zeitstempel",
-              "sv": "Första värdet tidsstämpel"
+              "sv": "Första värdet tidsstämpel",
+              "nl": "Tijdstempel eerste waarde",
+              "no": "Tidsstempel for første verdi"
             },
             "example": 1667631600
           },
@@ -1485,7 +1809,9 @@
             "title": {
               "en": "First value formatted date",
               "de": "Erster Wert formatiertes Datum",
-              "sv": "Första värdet formaterat datum"
+              "sv": "Första värdet formaterat datum",
+              "nl": "Opgemaakte datum eerste waarde",
+              "no": "Formatert dato for første verdi"
             },
             "example": "06/11/2022, 09:00:00"
           },
@@ -1495,7 +1821,9 @@
             "title": {
               "en": "Last value",
               "de": "Letzter Wert",
-              "sv": "Sista värde"
+              "sv": "Sista värde",
+              "nl": "Laatste waarde",
+              "no": "Siste verdi"
             },
             "example": 1.337
           },
@@ -1505,7 +1833,9 @@
             "title": {
               "en": "Last value timestamp",
               "de": "Letzter Wert Zeitstempel",
-              "sv": "Sista värde tidsstämpel"
+              "sv": "Sista värde tidsstämpel",
+              "nl": "Tijdstempel laatste waarde",
+              "no": "Tidsstempel for siste verdi"
             },
             "example": 1667754000
           },
@@ -1515,7 +1845,9 @@
             "title": {
               "en": "Last value formatted date",
               "de": "Letzter Wert formatiertes Datum",
-              "sv": "Sista värdet formaterat datum"
+              "sv": "Sista värdet formaterat datum",
+              "nl": "Opgemaakte datum laatste waarde",
+              "no": "Formatert dato for siste verdi"
             },
             "example": "06/11/2022, 19:00:00"
           },
@@ -1525,7 +1857,9 @@
             "title": {
               "en": "Number of used data points",
               "de": "Anzahl der verwendeten Daten",
-              "sv": "Antal använda datapunkter"
+              "sv": "Antal använda datapunkter",
+              "nl": "Aantal gebruikte datapunten",
+              "no": "Antall brukte datapunkter"
             },
             "example": 1337
           }
@@ -1536,17 +1870,23 @@
         "title": {
           "en": "Calculate trend",
           "de": "Tendenz berechnen",
-          "sv": "Beräkna trenden"
+          "sv": "Beräkna trenden",
+          "nl": "Bereken trend",
+          "no": "Beregn trend"
         },
         "hint": {
           "en": "To use the results you need to use the 'Trend calculated'-WHEN card.",
           "de": "Um die Ergebnisse zu verwenden, müssen Sie die Wenn-Karte „Tendenz berechnet“ verwenden.",
-          "sv": "Genom att använda NÄR-kortet 'Trend beräknad' får man resultatet av beräkningen."
+          "sv": "Genom att använda NÄR-kortet 'Trend beräknad' får man resultatet av beräkningen.",
+          "nl": "Gebruik de ALS-kaart 'Trend berekend' om de resultaten te gebruiken.",
+          "no": "Bruk NÅR-kortet 'Trend beregnet' for å bruke resultatene."
         },
         "titleFormatted": {
           "en": "Calculate trend for [[insight]] based on the last [[range]] [[unit]], ignoring values below [[ignoreBelow]] and above [[ignoreAbove]], label [[label]]",
           "de": "Berechne Tendenz für [[insight]] basierend auf die letzten [[range]] [[unit]], ohne Werte unter [[ignoreBelow]] und über [[ignoreAbove]], Label [[label]]",
-          "sv": "Beräkna trenden för [[insight]] baserat på de senaste [[range]] [[unit]], utan värden under [[ignoreBelow]] och över [[ignoreAbove]], etikett [[label]]"
+          "sv": "Beräkna trenden för [[insight]] baserat på de senaste [[range]] [[unit]], utan värden under [[ignoreBelow]] och över [[ignoreAbove]], etikett [[label]]",
+          "nl": "Bereken de trend voor [[insight]] op basis van de laatste [[range]] [[unit]], zonder waarden onder [[ignoreBelow]] en boven [[ignoreAbove]], label [[label]]",
+          "no": "Beregn trenden for [[insight]] basert på de siste [[range]] [[unit]], uten verdier under [[ignoreBelow]] og over [[ignoreAbove]], etikett [[label]]"
         },
         "args": [
           {
@@ -1555,7 +1895,9 @@
             "title": {
               "en": "Insight",
               "de": "Einblick",
-              "sv": "Insights-data"
+              "sv": "Insights-data",
+              "nl": "Insight",
+              "no": "Insight"
             }
           },
           {
@@ -1564,7 +1906,9 @@
             "title": {
               "en": "Time range",
               "de": "Zeitraum",
-              "sv": "Tidsintervall"
+              "sv": "Tidsintervall",
+              "nl": "Tijdsbereik",
+              "no": "Tidsrom"
             },
             "min": 1,
             "value": 15
@@ -1575,7 +1919,9 @@
             "title": {
               "en": "Time unit",
               "de": "Zeiteinheit",
-              "sv": "Tidsenhet"
+              "sv": "Tidsenhet",
+              "nl": "Tijdseenheid",
+              "no": "Tidsenhet"
             },
             "values": [
               {
@@ -1583,7 +1929,9 @@
                 "label": {
                   "en": "Minutes",
                   "de": "Minuten",
-                  "sv": "Minuter"
+                  "sv": "Minuter",
+                  "nl": "Minuten",
+                  "no": "Minutter"
                 }
               },
               {
@@ -1591,7 +1939,9 @@
                 "label": {
                   "en": "Hours",
                   "de": "Stunden",
-                  "sv": "Timmar"
+                  "sv": "Timmar",
+                  "nl": "Uren",
+                  "no": "Timer"
                 }
               },
               {
@@ -1599,7 +1949,9 @@
                 "label": {
                   "en": "Days",
                   "de": "Tage",
-                  "sv": "Dagar"
+                  "sv": "Dagar",
+                  "nl": "Dagen",
+                  "no": "Dager"
                 }
               }
             ]
@@ -1610,12 +1962,16 @@
             "title": {
               "en": "Ignore values below",
               "de": "Werte ignorieren unter",
-              "sv": "Ignorera värden under"
+              "sv": "Ignorera värden under",
+              "nl": "Negeer waarden onder",
+              "no": "Ignorer verdier under"
             },
             "placeholder": {
               "en": "Optional",
               "de": "Optional",
-              "sv": "Valfri"
+              "sv": "Valfri",
+              "nl": "Optioneel",
+              "no": "Valgfritt"
             },
             "required": false
           },
@@ -1625,12 +1981,16 @@
             "title": {
               "en": "Ignore values above",
               "de": "Werte ignorieren über",
-              "sv": "Ignorera värden över"
+              "sv": "Ignorera värden över",
+              "nl": "Negeer waarden boven",
+              "no": "Ignorer verdier over"
             },
             "placeholder": {
               "en": "Optional",
               "de": "Optional",
-              "sv": "Valfri"
+              "sv": "Valfri",
+              "nl": "Optioneel",
+              "no": "Valgfritt"
             },
             "required": false
           },
@@ -1640,12 +2000,16 @@
             "title": {
               "en": "Label",
               "de": "Label",
-              "sv": "Etikett"
+              "sv": "Etikett",
+              "nl": "Label",
+              "no": "Etikett"
             },
             "placeholder": {
               "en": "Optional, e.g. daily",
               "de": "Optional, z.B. täglich",
-              "sv": "Valfri, t.ex. daglig"
+              "sv": "Valfri, t.ex. daglig",
+              "nl": "Optioneel, bijv. dagelijks",
+              "no": "Valgfritt, f.eks. daglig"
             },
             "required": false
           }

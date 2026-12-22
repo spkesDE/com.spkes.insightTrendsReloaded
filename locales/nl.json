@@ -1,0 +1,68 @@
+{
+  "app": {
+    "logic": "Logica",
+    "system": "Systeem",
+    "unknown": "Onbekend",
+    "weather": "Weer"
+  },
+  "settings": {
+    "average": "Gemiddelde",
+    "days": "Dagen",
+    "firstValue": "Eerste waarde",
+    "firstValueTime": "Tijd van eerste waarde",
+    "firstValueTimestamp": "Tijdstempel van eerste waarde",
+    "hours": "Uren",
+    "insights": "Insights",
+    "lastValue": "Laatste waarde",
+    "lastValueTime": "Tijd van laatste waarde",
+    "lastValueTimestamp": "Tijdstempel van laatste waarde",
+    "maximum": "Maximum",
+    "median": "Mediaan",
+    "minimum": "Minimum",
+    "minutes": "Minuten",
+    "miscSettings": "Overige instellingen",
+    "percent": "Procent",
+    "percentile": "Percentiel",
+    "removeNullValues": "Verwijder <code>'null'</code>-waarden",
+    "removeNullValuesInfo": "Bij sommige gebruikers is de laatste waarde null. Deze optie controleert alle datapunten en filtert ze indien nodig (waarde == null).",
+    "roundPercentage": "Percentage afronden",
+    "settings": "Instellingen",
+    "significantFigures": "Significante cijfers",
+    "significantFiguresHeader": "Instellingen voor significante cijfers",
+    "significantFiguresTrendValue": "Trendwaarde negeren",
+    "sizeOfDataPoints": "Aantal gebruikte datapunten",
+    "standardDeviation": "Standaardafwijking",
+    "trend": "Trend",
+    "trendDirection": "Trendrichting",
+    "humanizedTrend": "Trendwaarde leesbaarder maken",
+    "humanizedTrendInfo": "Deze functie maakt de trendwaarde beter leesbaar door heel kleine getallen op te schalen. Voorbeeld: in plaats van 0,000002 zie je bijvoorbeeld +12 of -8, afhankelijk van de richting.",
+    "mainMenu": {
+      "explorer": "Insights-verkenner"
+    },
+    "misc": {
+      "back": "Terug"
+    },
+    "significantFiguresValue": "Cijfers",
+    "explorer": {
+      "search": "Insights zoeken...",
+      "noResults": "Geen resultaten",
+      "hint": "Zoek een Insight om de grafiek en statistieken te bekijken.",
+      "range": "Tijdsbereik",
+      "statistics": "Statistieken",
+      "values": "Waarden",
+      "noSelection": "Geen Insight geselecteerd",
+      "history": "Geschiedenis",
+      "value": "Waarde",
+      "trendUp": "Stijgend",
+      "trendDown": "Dalend",
+      "trendFlat": "Gelijkblijvend",
+      "dataPoints": "Datapunten",
+      "noData": "Geen gegevens in dit tijdsbereik",
+      "noDataHint": "Kies een langer tijdsbereik, controleer de genegeerde waarden of controleer of het apparaat waarden doorgeeft.",
+      "tapHint": "Tik op lange waarden om ze volledig te zien.",
+      "ignore": "Waarden negeren",
+      "below": "onder",
+      "above": "boven"
+    }
+  }
+}

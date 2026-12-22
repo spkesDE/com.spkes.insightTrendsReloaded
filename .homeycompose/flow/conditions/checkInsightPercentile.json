@@ -2,12 +2,16 @@
   "title": {
     "en": "Check Insight Percentile",
     "de": "Überprüfe Einblick Perzentil",
-    "sv": "Testa percentilen på Insights-data"
+    "sv": "Testa percentilen på Insights-data",
+    "nl": "Controleer Insight-percentiel",
+    "no": "Sjekk Insight-persentil"
   },
   "titleFormatted": {
     "en": "Check if [[percent]] of the values of [[insight]] are [[operator]] [[value]] for the past [[range]] [[unit]], ignoring values below [[ignoreBelow]] and above [[ignoreAbove]]",
     "de": "Prüfe ob [[percent]] der Werte von [[insight]] [[operator]] [[value]], für die vergangenen [[range]] [[unit]], ohne Werte unter [[ignoreBelow]] und über [[ignoreAbove]], sind.",
-    "sv": "Testa om [[percent]] för [[insight]] är [[operator]] [[value]] under de senaste [[range]] [[unit]], utan värden under [[ignoreBelow]] och över [[ignoreAbove]]"
+    "sv": "Testa om [[percent]] för [[insight]] är [[operator]] [[value]] under de senaste [[range]] [[unit]], utan värden under [[ignoreBelow]] och över [[ignoreAbove]]",
+    "nl": "Controleer of [[percent]] van de waarden van [[insight]] [[operator]] [[value]] is in de afgelopen [[range]] [[unit]], zonder waarden onder [[ignoreBelow]] en boven [[ignoreAbove]]",
+    "no": "Sjekk om [[percent]] av verdiene for [[insight]] er [[operator]] [[value]] de siste [[range]] [[unit]], uten verdier under [[ignoreBelow]] og over [[ignoreAbove]]"
   },
   "args": [
     {
@@ -16,7 +20,9 @@
       "title": {
         "en": "Insight",
         "de": "Einblick",
-        "sv": "Insights-data"
+        "sv": "Insights-data",
+        "nl": "Insight",
+        "no": "Insight"
       }
     },
     {
@@ -25,7 +31,9 @@
       "title": {
         "en": "Time range",
         "de": "Zeitraum",
-        "sv": "Tidsintervall"
+        "sv": "Tidsintervall",
+        "nl": "Tijdsbereik",
+        "no": "Tidsrom"
       },
       "min": 1,
       "value": 15
@@ -36,7 +44,9 @@
       "title": {
         "en": "Time unit",
         "de": "Zeiteinheit",
-        "sv": "Tidsenhet"
+        "sv": "Tidsenhet",
+        "nl": "Tijdseenheid",
+        "no": "Tidsenhet"
       },
       "values": [
         {
@@ -44,7 +54,9 @@
           "label": {
             "en": "Minutes",
             "de": "Minuten",
-            "sv": "Minuter"
+            "sv": "Minuter",
+            "nl": "Minuten",
+            "no": "Minutter"
           }
         },
         {
@@ -52,7 +64,9 @@
           "label": {
             "en": "Hours",
             "de": "Stunden",
-            "sv": "Timmar"
+            "sv": "Timmar",
+            "nl": "Uren",
+            "no": "Timer"
           }
         },
         {
@@ -60,7 +74,9 @@
           "label": {
             "en": "Days",
             "de": "Tage",
-            "sv": "Dagar"
+            "sv": "Dagar",
+            "nl": "Dagen",
+            "no": "Dager"
           }
         }
       ]
@@ -71,7 +87,9 @@
       "title": {
         "en": "Percent",
         "de": "Prozent",
-        "sv": "Procent"
+        "sv": "Procent",
+        "nl": "Procent",
+        "no": "Prosent"
       },
       "min": 0,
       "max": 100,
@@ -85,7 +103,9 @@
       "title": {
         "en": "Operator",
         "de": "Operator",
-        "sv": "Relation"
+        "sv": "Relation",
+        "nl": "Operator",
+        "no": "Operator"
       },
       "values": [
         {
@@ -93,7 +113,9 @@
           "label": {
             "en": "smaller than",
             "de": "kleiner als",
-            "sv": "mindre än"
+            "sv": "mindre än",
+            "nl": "kleiner dan",
+            "no": "mindre enn"
           }
         },
         {
@@ -101,7 +123,9 @@
           "label": {
             "en": "smaller than or equals to",
             "de": "kleiner oder gleich als",
-            "sv": "mindre än eller lika med"
+            "sv": "mindre än eller lika med",
+            "nl": "kleiner dan of gelijk aan",
+            "no": "mindre enn eller lik"
           }
         },
         {
@@ -109,7 +133,9 @@
           "label": {
             "en": "equal to",
             "de": "gleich als",
-            "sv": "lika med"
+            "sv": "lika med",
+            "nl": "gelijk aan",
+            "no": "lik"
           }
         },
         {
@@ -117,7 +143,9 @@
           "label": {
             "en": "not equal to",
             "de": "nicht gleich als",
-            "sv": "inte lika med"
+            "sv": "inte lika med",
+            "nl": "niet gelijk aan",
+            "no": "ikke lik"
           }
         },
         {
@@ -125,7 +153,9 @@
           "label": {
             "en": "greater or equal than",
             "de": "größer oder gleich als",
-            "sv": "större än eller lika med"
+            "sv": "större än eller lika med",
+            "nl": "groter dan of gelijk aan",
+            "no": "større enn eller lik"
           }
         },
         {
@@ -133,7 +163,9 @@
           "label": {
             "en": "greater than",
             "de": "größer als",
-            "sv": "större än"
+            "sv": "större än",
+            "nl": "groter dan",
+            "no": "større enn"
           }
         }
       ]
@@ -144,7 +176,9 @@
       "title": {
         "en": "Value",
         "de": "Wert",
-        "sv": "Värde"
+        "sv": "Värde",
+        "nl": "Waarde",
+        "no": "Verdi"
       }
     },
     {
@@ -153,12 +187,16 @@
       "title": {
         "en": "Ignore values below",
         "de": "Werte ignorieren unter",
-        "sv": "Ignorera värden under"
+        "sv": "Ignorera värden under",
+        "nl": "Negeer waarden onder",
+        "no": "Ignorer verdier under"
       },
       "placeholder": {
         "en": "Optional",
         "de": "Optional",
-        "sv": "Valfri"
+        "sv": "Valfri",
+        "nl": "Optioneel",
+        "no": "Valgfritt"
       },
       "required": false
     },
@@ -168,12 +206,16 @@
       "title": {
         "en": "Ignore values above",
         "de": "Werte ignorieren über",
-        "sv": "Ignorera värden över"
+        "sv": "Ignorera värden över",
+        "nl": "Negeer waarden boven",
+        "no": "Ignorer verdier over"
       },
       "placeholder": {
         "en": "Optional",
         "de": "Optional",
-        "sv": "Valfri"
+        "sv": "Valfri",
+        "nl": "Optioneel",
+        "no": "Valgfritt"
       },
       "required": false
     }

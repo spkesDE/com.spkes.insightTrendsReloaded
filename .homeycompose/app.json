@@ -10,12 +10,16 @@
   "name": {
     "en": "Insight Trends Reloaded",
     "de": "Insight Trends Reloaded",
-    "sv": "Insight Trends Reloaded"
+    "sv": "Insight Trends Reloaded",
+    "nl": "Insight Trends Reloaded",
+    "no": "Insight Trends Reloaded"
   },
   "description": {
     "en": "Get more out of your Insights",
     "de": "Hole mehr aus deinen Insights heraus!",
-    "sv": "Mer nytta av dina Insights-data!"
+    "sv": "Mer nytta av dina Insights-data!",
+    "nl": "Haal meer uit je Insights",
+    "no": "Få mer ut av Insights"
   },
   "category": [
     "tools"
