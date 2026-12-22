@@ -1,13 +1,13 @@
 {
   "title": {
     "en": "Calculate percentage",
-    "de": "Prozentualer Anteil berechnen",
+    "de": "Prozentualen Anteil berechnen",
     "sv": "Beräkna procent"
   },
   "highlight": true,
   "titleFormatted": {
     "en": "Calculate percentage for [[insight]] in time period [[range]] [[unit]], ignoring values below [[ignoreBelow]] and above [[ignoreAbove]]. If the value [[operator]] as [[value]].",
-    "de": "Berechne Prozentualer Anteil für [[insight]] in der Zeitspanne [[range]] [[unit]], ohne Werte unter [[ignoreBelow]] und über [[ignoreAbove]]. Wenn der Wert [[operator]] als [[value]].",
+    "de": "Berechne prozentualen Anteil für [[insight]] in der Zeitspanne [[range]] [[unit]], ohne Werte unter [[ignoreBelow]] und über [[ignoreAbove]]. Wenn der Wert [[operator]] als [[value]].",
     "sv": "Beräkna procent för [[insight]] i tidsperiod [[range]] [[unit]], utan värden under [[ignoreBelow]] och över [[ignoreAbove]]. Om värdet [[operator]] som [[value]]."
   },
   "args": [
@@ -36,7 +36,7 @@
       "name": "unit",
       "title": {
         "en": "Time unit",
-        "de": "Zeit einheit",
+        "de": "Zeiteinheit",
         "sv": "Tidsenhet"
       },
       "values": [
@@ -181,7 +181,7 @@
       "type": "number",
       "title": {
         "en": "Number of used data points",
-        "de": "Anzahl der verwenden Daten",
+        "de": "Anzahl der verwendeten Daten",
         "sv": "Antal använda datapunkter"
       },
       "example": 1337
