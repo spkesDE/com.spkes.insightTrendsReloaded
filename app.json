@@ -1,7 +1,7 @@
 {
   "_comment": "This file is generated. Please edit .homeycompose/app.json instead.",
   "id": "com.spkes.insightTrendsReloaded",
-  "version": "1.6.0",
+  "version": "1.6.2",
   "compatibility": ">=8.1.0",
   "sdk": 3,
   "brandColor": "#AA3939",
@@ -85,7 +85,7 @@
         },
         "titleFormatted": {
           "en": "When the percentile calculation for [[insight]] has finished",
-          "de": "Wenn die Perzentil berechnung für [[insight]] abgeschlossen ist",
+          "de": "Wenn die Perzentilberechnung für [[insight]] abgeschlossen ist",
           "sv": "När percentilen för [[insight]] är beräknad"
         },
         "args": [
@@ -125,7 +125,7 @@
             "type": "number",
             "title": {
               "en": "Number of used data points",
-              "de": "Anzahl der verwenden Daten",
+              "de": "Anzahl der verwendeten Daten",
               "sv": "Antal använda datapunkter"
             },
             "example": 1337
@@ -256,7 +256,7 @@
             "type": "string",
             "title": {
               "en": "Trend direction",
-              "de": "Tendenz Richtung",
+              "de": "Tendenzrichtung",
               "sv": "Trendriktning"
             },
             "example": "up"
@@ -317,7 +317,7 @@
             "title": {
               "en": "Last value formatted date",
               "de": "Letzter Wert formatiertes Datum",
-              "sv": "Senaste värdeformaterade datum"
+              "sv": "Sista värdet formaterat datum"
             },
             "example": "06/11/2022, 19:00:00"
           },
@@ -326,7 +326,7 @@
             "type": "number",
             "title": {
               "en": "Number of used data points",
-              "de": "Anzahl der verwenden Daten",
+              "de": "Anzahl der verwendeten Daten",
               "sv": "Antal använda datapunkter"
             },
             "example": 1337
@@ -403,7 +403,7 @@
             "name": "unit",
             "title": {
               "en": "Time unit",
-              "de": "Zeit einheit",
+              "de": "Zeiteinheit",
               "sv": "Tidsenhet"
             },
             "values": [
@@ -630,7 +630,7 @@
             "name": "unit",
             "title": {
               "en": "Time unit",
-              "de": "Zeit einheit",
+              "de": "Zeiteinheit",
               "sv": "Tidsenhet"
             },
             "values": [
@@ -780,13 +780,13 @@
       {
         "title": {
           "en": "Calculate percentage",
-          "de": "Prozentualer Anteil berechnen",
+          "de": "Prozentualen Anteil berechnen",
           "sv": "Beräkna procent"
         },
         "highlight": true,
         "titleFormatted": {
           "en": "Calculate percentage for [[insight]] in time period [[range]] [[unit]], ignoring values below [[ignoreBelow]] and above [[ignoreAbove]]. If the value [[operator]] as [[value]].",
-          "de": "Berechne Prozentualer Anteil für [[insight]] in der Zeitspanne [[range]] [[unit]], ohne Werte unter [[ignoreBelow]] und über [[ignoreAbove]]. Wenn der Wert [[operator]] als [[value]].",
+          "de": "Berechne prozentualen Anteil für [[insight]] in der Zeitspanne [[range]] [[unit]], ohne Werte unter [[ignoreBelow]] und über [[ignoreAbove]]. Wenn der Wert [[operator]] als [[value]].",
           "sv": "Beräkna procent för [[insight]] i tidsperiod [[range]] [[unit]], utan värden under [[ignoreBelow]] och över [[ignoreAbove]]. Om värdet [[operator]] som [[value]]."
         },
         "args": [
@@ -815,7 +815,7 @@
             "name": "unit",
             "title": {
               "en": "Time unit",
-              "de": "Zeit einheit",
+              "de": "Zeiteinheit",
               "sv": "Tidsenhet"
             },
             "values": [
@@ -960,7 +960,7 @@
             "type": "number",
             "title": {
               "en": "Number of used data points",
-              "de": "Anzahl der verwenden Daten",
+              "de": "Anzahl der verwendeten Daten",
               "sv": "Antal använda datapunkter"
             },
             "example": 1337
@@ -978,7 +978,7 @@
         "hint": {
           "en": "To use the results you need to use the 'Percentile calculated'-WHEN card. Passing in 50% as an argument will return the median, while 25% and 75% will return the first and third quartiles respectively.",
           "de": "Um die Ergebnisse zu verwenden, müssen Sie die Wenn-Karte „Perzentil berechnet“ verwenden. Wenn Sie 50 % als Argument übergeben, wird der Median zurückgegeben, während 25 % und 75 % das erste bzw. dritte Quartil zurückgeben.",
-          "sv": "Använd NÄR-kortet 'Percentilen beräknad' i ett annat flöde för att få resultatet av beräkningen. Om man använder argumentet '50%' blir resultetat medianvärdet och man använder '25%' eller '75%' får man första respektive tredje kvartilen som resultat."
+          "sv": "Använd NÄR-kortet 'Percentilen beräknad' i ett annat flöde för att få resultatet av beräkningen. Om man använder argumentet '50%' blir resultatet medianvärdet och man använder '25%' eller '75%' får man första respektive tredje kvartilen som resultat."
         },
         "titleFormatted": {
           "en": "Calculate percentile of [[percent]] for [[insight]] based on the last [[range]] [[unit]], ignoring values below [[ignoreBelow]] and above [[ignoreAbove]], label [[label]]",
@@ -1011,7 +1011,7 @@
             "name": "unit",
             "title": {
               "en": "Time unit",
-              "de": "Zeit einheit",
+              "de": "Zeiteinheit",
               "sv": "Tidsenhet"
             },
             "values": [
@@ -1127,7 +1127,7 @@
             "type": "number",
             "title": {
               "en": "Number of used data points",
-              "de": "Anzahl der verwenden Daten",
+              "de": "Anzahl der verwendeten Daten",
               "sv": "Antal använda datapunkter"
             },
             "example": 1337
@@ -1144,7 +1144,7 @@
         "hint": {
           "en": "To use the results you need to use the 'Percentile calculated'-WHEN card. Passing in 50% as an argument will return the median, while 25% and 75% will return the first and third quartiles respectively.",
           "de": "Um die Ergebnisse zu verwenden, müssen Sie die Wenn-Karte „Perzentil berechnet“ verwenden. Wenn Sie 50 % als Argument übergeben, wird der Median zurückgegeben, während 25 % und 75 % das erste bzw. dritte Quartil zurückgeben.",
-          "sv": "Använd NÄR-kortet 'Percentilen beräknad' i ett annat flöde för att få resultatet av beräkningen. Om man använder argumentet '50%' blir resultetat medianvärdet och man använder '25%' eller '75%' får man första respektive tredje kvartilen som resultat."
+          "sv": "Använd NÄR-kortet 'Percentilen beräknad' i ett annat flöde för att få resultatet av beräkningen. Om man använder argumentet '50%' blir resultatet medianvärdet och man använder '25%' eller '75%' får man första respektive tredje kvartilen som resultat."
         },
         "titleFormatted": {
           "en": "Calculate percentile of [[percent]] for [[insight]] based on the last [[range]] [[unit]], ignoring values below [[ignoreBelow]] and above [[ignoreAbove]], label [[label]]",
@@ -1177,7 +1177,7 @@
             "name": "unit",
             "title": {
               "en": "Time unit",
-              "de": "Zeit einheit",
+              "de": "Zeiteinheit",
               "sv": "Tidsenhet"
             },
             "values": [
@@ -1312,7 +1312,7 @@
             "name": "unit",
             "title": {
               "en": "Time unit",
-              "de": "Zeit einheit",
+              "de": "Zeiteinheit",
               "sv": "Tidsenhet"
             },
             "values": [
@@ -1454,7 +1454,7 @@
             "type": "string",
             "title": {
               "en": "Trend direction",
-              "de": "Tendenz Richtung",
+              "de": "Tendenzrichtung",
               "sv": "Trendriktning"
             },
             "example": "up"
@@ -1515,7 +1515,7 @@
             "title": {
               "en": "Last value formatted date",
               "de": "Letzter Wert formatiertes Datum",
-              "sv": "Senaste värdeformaterade datum"
+              "sv": "Sista värdet formaterat datum"
             },
             "example": "06/11/2022, 19:00:00"
           },
@@ -1524,7 +1524,7 @@
             "type": "number",
             "title": {
               "en": "Number of used data points",
-              "de": "Anzahl der verwenden Daten",
+              "de": "Anzahl der verwendeten Daten",
               "sv": "Antal använda datapunkter"
             },
             "example": 1337
@@ -1574,7 +1574,7 @@
             "name": "unit",
             "title": {
               "en": "Time unit",
-              "de": "Zeit einheit",
+              "de": "Zeiteinheit",
               "sv": "Tidsenhet"
             },
             "values": [

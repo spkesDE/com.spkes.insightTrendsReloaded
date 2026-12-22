@@ -11,7 +11,7 @@
   },
   "titleFormatted": {
     "en": "When the percentile calculation for [[insight]] has finished",
-    "de": "Wenn die Perzentil berechnung für [[insight]] abgeschlossen ist",
+    "de": "Wenn die Perzentilberechnung für [[insight]] abgeschlossen ist",
     "sv": "När percentilen för [[insight]] är beräknad"
   },
   "args": [
@@ -51,7 +51,7 @@
       "type": "number",
       "title": {
         "en": "Number of used data points",
-        "de": "Anzahl der verwenden Daten",
+        "de": "Anzahl der verwendeten Daten",
         "sv": "Antal använda datapunkter"
       },
       "example": 1337

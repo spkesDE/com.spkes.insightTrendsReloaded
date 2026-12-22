@@ -41,7 +41,7 @@
       "name": "unit",
       "title": {
         "en": "Time unit",
-        "de": "Zeit einheit",
+        "de": "Zeiteinheit",
         "sv": "Tidsenhet"
       },
       "values": [
@@ -183,7 +183,7 @@
       "type": "string",
       "title": {
         "en": "Trend direction",
-        "de": "Tendenz Richtung",
+        "de": "Tendenzrichtung",
         "sv": "Trendriktning"
       },
       "example": "up"
@@ -244,7 +244,7 @@
       "title": {
         "en": "Last value formatted date",
         "de": "Letzter Wert formatiertes Datum",
-        "sv": "Senaste värdeformaterade datum"
+        "sv": "Sista värdet formaterat datum"
       },
       "example": "06/11/2022, 19:00:00"
     },
@@ -253,7 +253,7 @@
       "type": "number",
       "title": {
         "en": "Number of used data points",
-        "de": "Anzahl der verwenden Daten",
+        "de": "Anzahl der verwendeten Daten",
         "sv": "Antal använda datapunkter"
       },
       "example": 1337
