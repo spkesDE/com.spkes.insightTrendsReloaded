@@ -2,17 +2,23 @@
   "title": {
     "en": "Trend calculated",
     "de": "Tendenz berechnet",
-    "sv": "Trenden beräknad"
+    "sv": "Trenden beräknad",
+    "nl": "Trend berekend",
+    "no": "Trend beregnet"
   },
   "hint": {
     "en": "Use the 'Calculate trend' THEN Card to trigger this card.",
     "de": "Verwenden Sie die DANN-Karte „Trend berechnen“, um diese Karte auszulösen.",
-    "sv": "Använd DÅ-kortet 'Beräkna trenden' i ett annat flöde för att trigga detta kort"
+    "sv": "Använd DÅ-kortet 'Beräkna trenden' i ett annat flöde för att trigga detta kort",
+    "nl": "Gebruik de DAN-kaart 'Bereken trend' om deze kaart te activeren.",
+    "no": "Bruk SÅ-kortet 'Beregn trend' for å utløse dette kortet."
   },
   "titleFormatted": {
     "en": "When the trend calculation for [[insight]] has finished",
     "de": "Wenn die Trendberechnung für [[insight]] abgeschlossen ist",
-    "sv": "När trenden för [[insight]] är beräknad"
+    "sv": "När trenden för [[insight]] är beräknad",
+    "nl": "Als de trendberekening voor [[insight]] klaar is",
+    "no": "Når trendberegningen for [[insight]] er ferdig"
   },
   "args": [
     {
@@ -21,7 +27,9 @@
       "title": {
         "en": "Insight",
         "de": "Einblick",
-        "sv": "Insights-data"
+        "sv": "Insights-data",
+        "nl": "Insight",
+        "no": "Insight"
       }
     }
   ],
@@ -32,7 +40,9 @@
       "title": {
         "en": "Minimum Value",
         "de": "Minimalwert",
-        "sv": "Minimivärde"
+        "sv": "Minimivärde",
+        "nl": "Minimumwaarde",
+        "no": "Minimumsverdi"
       },
       "example": -1337
     },
@@ -42,7 +52,9 @@
       "title": {
         "en": "Maximum Value",
         "de": "Maximalwert",
-        "sv": "Maximivärde"
+        "sv": "Maximivärde",
+        "nl": "Maximumwaarde",
+        "no": "Maksimumsverdi"
       },
       "example": 1337
     },
@@ -52,7 +64,9 @@
       "title": {
         "en": "Average Value",
         "de": "Mittelwert",
-        "sv": "Medelvärde"
+        "sv": "Medelvärde",
+        "nl": "Gemiddelde waarde",
+        "no": "Gjennomsnittsverdi"
       },
       "example": 668.5
     },
@@ -62,7 +76,9 @@
       "title": {
         "en": "Median",
         "de": "Median",
-        "sv": "Medianvärde"
+        "sv": "Medianvärde",
+        "nl": "Mediaan",
+        "no": "Median"
       },
       "example": 668.5
     },
@@ -72,7 +88,9 @@
       "title": {
         "en": "Standard Deviation",
         "de": "Standardabweichung",
-        "sv": "Standardavvikelse"
+        "sv": "Standardavvikelse",
+        "nl": "Standaardafwijking",
+        "no": "Standardavvik"
       },
       "example": 13.37
     },
@@ -82,7 +100,9 @@
       "title": {
         "en": "Trend",
         "de": "Tendenz",
-        "sv": "Trend"
+        "sv": "Trend",
+        "nl": "Trend",
+        "no": "Trend"
       },
       "example": 1.337
     },
@@ -92,7 +112,9 @@
       "title": {
         "en": "Trend direction",
         "de": "Tendenzrichtung",
-        "sv": "Trendriktning"
+        "sv": "Trendriktning",
+        "nl": "Trendrichting",
+        "no": "Trendretning"
       },
       "example": "up"
     },
@@ -102,7 +124,9 @@
       "title": {
         "en": "First value",
         "de": "Erster Wert",
-        "sv": "Första värdet"
+        "sv": "Första värdet",
+        "nl": "Eerste waarde",
+        "no": "Første verdi"
       },
       "example": 1
     },
@@ -112,7 +136,9 @@
       "title": {
         "en": "First value timestamp",
         "de": "Erster Wert Zeitstempel",
-        "sv": "Första värdet tidsstämpel"
+        "sv": "Första värdet tidsstämpel",
+        "nl": "Tijdstempel eerste waarde",
+        "no": "Tidsstempel for første verdi"
       },
       "example": 1667631600
     },
@@ -122,7 +148,9 @@
       "title": {
         "en": "First value formatted date",
         "de": "Erster Wert formatiertes Datum",
-        "sv": "Första värdet formaterat datum"
+        "sv": "Första värdet formaterat datum",
+        "nl": "Opgemaakte datum eerste waarde",
+        "no": "Formatert dato for første verdi"
       },
       "example": "06/11/2022, 09:00:00"
     },
@@ -132,7 +160,9 @@
       "title": {
         "en": "Last value",
         "de": "Letzter Wert",
-        "sv": "Sista värde"
+        "sv": "Sista värde",
+        "nl": "Laatste waarde",
+        "no": "Siste verdi"
       },
       "example": 1.337
     },
@@ -142,7 +172,9 @@
       "title": {
         "en": "Last value timestamp",
         "de": "Letzter Wert Zeitstempel",
-        "sv": "Sista värde tidsstämpel"
+        "sv": "Sista värde tidsstämpel",
+        "nl": "Tijdstempel laatste waarde",
+        "no": "Tidsstempel for siste verdi"
       },
       "example": 1667754000
     },
@@ -152,7 +184,9 @@
       "title": {
         "en": "Last value formatted date",
         "de": "Letzter Wert formatiertes Datum",
-        "sv": "Sista värdet formaterat datum"
+        "sv": "Sista värdet formaterat datum",
+        "nl": "Opgemaakte datum laatste waarde",
+        "no": "Formatert dato for siste verdi"
       },
       "example": "06/11/2022, 19:00:00"
     },
@@ -162,7 +196,9 @@
       "title": {
         "en": "Number of used data points",
         "de": "Anzahl der verwendeten Daten",
-        "sv": "Antal använda datapunkter"
+        "sv": "Antal använda datapunkter",
+        "nl": "Aantal gebruikte datapunten",
+        "no": "Antall brukte datapunkter"
       },
       "example": 1337
     },
@@ -172,7 +208,9 @@
       "title": {
         "en": "Time range",
         "de": "Zeitraum",
-        "sv": "Tidsintervall"
+        "sv": "Tidsintervall",
+        "nl": "Tijdsbereik",
+        "no": "Tidsrom"
       },
       "example": 15
     },
@@ -182,7 +220,9 @@
       "title": {
         "en": "Time unit (minutes, hours, days)",
         "de": "Zeiteinheit (minutes, hours, days)",
-        "sv": "Tidsenhet (minutes, hours, days)"
+        "sv": "Tidsenhet (minutes, hours, days)",
+        "nl": "Tijdseenheid (minutes, hours, days)",
+        "no": "Tidsenhet (minutes, hours, days)"
       },
       "example": "minutes"
     },
@@ -192,7 +232,9 @@
       "title": {
         "en": "Label",
         "de": "Label",
-        "sv": "Etikett"
+        "sv": "Etikett",
+        "nl": "Label",
+        "no": "Etikett"
       },
       "example": "daily"
     }

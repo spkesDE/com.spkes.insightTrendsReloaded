@@ -1,0 +1,68 @@
+{
+  "app": {
+    "logic": "Logikk",
+    "system": "System",
+    "unknown": "Ukjent",
+    "weather": "Vær"
+  },
+  "settings": {
+    "average": "Gjennomsnitt",
+    "days": "Dager",
+    "firstValue": "Første verdi",
+    "firstValueTime": "Tid for første verdi",
+    "firstValueTimestamp": "Tidsstempel for første verdi",
+    "hours": "Timer",
+    "insights": "Insights",
+    "lastValue": "Siste verdi",
+    "lastValueTime": "Tid for siste verdi",
+    "lastValueTimestamp": "Tidsstempel for siste verdi",
+    "maximum": "Maksimum",
+    "median": "Median",
+    "minimum": "Minimum",
+    "minutes": "Minutter",
+    "miscSettings": "Andre innstillinger",
+    "percent": "Prosent",
+    "percentile": "Persentil",
+    "removeNullValues": "Fjern <code>'null'</code>-verdier",
+    "removeNullValuesInfo": "Noen brukere opplever at den siste verdien er null. Dette valget sjekker alle datapunktene og filtrerer dem ved behov (verdi == null).",
+    "roundPercentage": "Avrund prosent",
+    "settings": "Innstillinger",
+    "significantFigures": "Signifikante sifre",
+    "significantFiguresHeader": "Innstillinger for signifikante sifre",
+    "significantFiguresTrendValue": "Ignorer trendverdi",
+    "sizeOfDataPoints": "Antall brukte datapunkter",
+    "standardDeviation": "Standardavvik",
+    "trend": "Trend",
+    "trendDirection": "Trendretning",
+    "humanizedTrend": "Gjør trendverdien lettere å lese",
+    "humanizedTrendInfo": "Denne funksjonen gjør trendverdien lettere å lese ved å skalere opp svært små tall. Eksempel: I stedet for 0,000002 kan du se +12 eller -8, avhengig av retningen.",
+    "mainMenu": {
+      "explorer": "Insights-utforsker"
+    },
+    "misc": {
+      "back": "Tilbake"
+    },
+    "significantFiguresValue": "Sifre",
+    "explorer": {
+      "search": "Søk i Insights...",
+      "noResults": "Ingen resultater",
+      "hint": "Søk etter en Insight for å se diagram og statistikk.",
+      "range": "Tidsrom",
+      "statistics": "Statistikk",
+      "values": "Verdier",
+      "noSelection": "Ingen Insight valgt",
+      "history": "Historikk",
+      "value": "Verdi",
+      "trendUp": "Stigende",
+      "trendDown": "Synkende",
+      "trendFlat": "Uendret",
+      "dataPoints": "Datapunkter",
+      "noData": "Ingen data i dette tidsrommet",
+      "noDataHint": "Velg et lengre tidsrom, kontroller de ignorerte verdiene, eller sjekk om enheten rapporterer verdier.",
+      "tapHint": "Trykk på lange verdier for å se hele verdien.",
+      "ignore": "Ignorer verdier",
+      "below": "under",
+      "above": "over"
+    }
+  }
+}
