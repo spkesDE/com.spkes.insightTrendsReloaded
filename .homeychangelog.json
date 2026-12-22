@@ -142,5 +142,8 @@
   },
   "1.6.2": {
     "en": "Fix Swedish less-than-or-equal flow labels"
+  },
+  "1.6.3": {
+    "en": "Added German and Swedish readme, fixed spelling errors in German and Swedish texts"
   }
 }
